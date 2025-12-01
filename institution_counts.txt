@@ -1,0 +1,1252 @@
+	count
+Massachusetts Institute of Technology	878
+Carnegie Mellon University	791
+University of California, Berkeley	565
+Stanford University	526
+University of Illinois at Urbana-Champaign	481
+Cornell University	377
+Georgia Institute of Technology	375
+University of Toronto	350
+University of Washington	308
+Princeton University	305
+Harvard University	285
+University of Michigan	271
+University of Texas at Austin	269
+Purdue University	239
+University of Maryland	236
+University of California, Los Angeles	229
+University of California, San Diego	218
+University of Pennsylvania	214
+University of Waterloo	214
+University of Wisconsin-Madison	213
+Tsinghua University	195
+Columbia University	194
+Northwestern University	183
+Brown University	180
+University of Massachusetts Amherst	178
+University of Southern California	166
+Yale University	159
+New York University	159
+Pennsylvania State University	153
+University of Minnesota	152
+Rutgers University	145
+University of Virginia	144
+University of California, Irvine	142
+California Institute of Technology	141
+Arizona State University	140
+University of British Columbia	139
+University of Colorado Boulder	138
+Ohio State University	137
+Duke University	135
+Rice University	131
+North Carolina State University	128
+Northeastern University	127
+University of Utah	125
+Texas A&M University	119
+Stony Brook University	117
+University of North Carolina at Chapel Hill	116
+Simon Fraser University	111
+Virginia Tech	110
+Indiana University Bloomington	109
+Johns Hopkins University	105
+University of California, Santa Barbara	105
+University of Chicago	105
+University of Rochester	95
+University of Florida	93
+University of Illinois at Chicago	92
+University of Alberta	92
+Peking University	92
+Oregon State University	90
+McGill University	89
+Indian Institute of Technology Kanpur	89
+Washington University in St. Louis	88
+George Mason University	87
+University of Science and Technology of China	86
+University of California, Santa Cruz	85
+University of California, Davis	84
+Indian Institute of Technology Madras	83
+Shanghai Jiao Tong University	80
+Boston University	79
+University of Texas at Dallas	74
+Rensselaer Polytechnic Institute	74
+Iowa State University	73
+University of California, Riverside	73
+University of Central Florida	72
+Washington State University	71
+Michigan State University	71
+University of Arizona	71
+University of Pittsburgh	71
+Zhejiang University	68
+Clemson University	68
+University of Notre Dame	62
+University of Tennessee	62
+Dartmouth College	62
+Vanderbilt University	61
+Indian Institute of Technology Bombay	60
+University of Calgary	59
+University at Buffalo	59
+College of William & Mary	58
+University of Maryland, Baltimore County	58
+National Technical University of Athens	58
+Sharif University of Technology	55
+Tufts University	55
+University of Cambridge	54
+ETH Zurich	53
+Indian Institute of Technology Delhi	53
+Worcester Polytechnic Institute	52
+Binghamton University	51
+University of Delaware	50
+National Taiwan University	49
+Hebrew University of Jerusalem	49
+Florida State University	48
+Fudan University	47
+Indian Institute of Technology Kharagpur	45
+University of Iowa	45
+Technion - Israel Institute of Technology	45
+Syracuse University	44
+University of North Carolina at Charlotte	44
+Tel Aviv University	43
+University of Nebraska-Lincoln	43
+Birla Institute of Technology and Science	42
+Université de Montréal	41
+University of Houston	41
+University of Connecticut	39
+Brandeis University	39
+Illinois Institute of Technology	39
+Case Western Reserve University	39
+Queen's University	36
+University of Texas at Arlington	34
+Nanjing University	33
+George Washington University	33
+University of Rhode Island	32
+École polytechnique fédérale de Lausanne	31
+Beihang University	31
+University of South Florida	31
+Stevens Institute of Technology	31
+Wayne State University	31
+University of Kansas	30
+Colorado State University	30
+Seoul National University	28
+Huazhong University of Science and Technology	28
+Bangladesh University of Engineering and Technology	28
+University of New Mexico	28
+National University of Singapore	28
+Naval Postgraduate School	28
+Temple University	28
+University of Oregon	27
+Georgetown University	26
+Drexel University	26
+University of Tulsa	25
+Emory University	25
+Jadavpur University	25
+Xi'an Jiaotong University	25
+Lehigh University	25
+University of Madras	24
+University of Mumbai	24
+University of Arkansas	23
+KAIST	23
+Hong Kong University of Science and Technology	22
+Bilkent University	22
+Middle East Technical University	22
+University of Oxford	22
+Alexandria University	22
+State University of New York	22
+Wuhan University	21
+University of Nevada, Reno	21
+Boston College	21
+New Mexico State University	21
+Toyota Technological Institute at Chicago	20
+Santa Clara University	20
+Politehnica University of Bucharest	20
+University of Patras	20
+University of Edinburgh	20
+Weizmann Institute of Science	19
+Karlsruhe Institute of Technology	19
+Technical University of Munich	19
+University of Crete	19
+Rochester Institute of Technology	18
+University of Tehran	17
+Aarhus University	17
+Aalborg University	17
+Kendriya Vidyalaya Indian Institute of Science, Bangalore	16
+Harbin Institute of Technology	16
+The Chinese University of Hong Kong	16
+Moscow State University	16
+Sapienza University of Rome	16
+University of Bucharest	16
+Beijing University of Posts and Telecommunications	16
+University of Victoria	15
+Swarthmore College	15
+Technische Universität Darmstadt	14
+Politecnico di Milano	14
+University of Manitoba	14
+Ben-Gurion University of the Negev	14
+Colorado School of Mines	14
+McMaster University	14
+University of Belgrade	13
+Williams College	13
+Beijing Institute of Technology	13
+Saarland University	12
+Boğaziçi University	12
+Shandong University	12
+Imperial College London	12
+Cairo University	12
+Aristotle University of Thessaloniki	11
+Australian National University	11
+Ain Shams University	11
+American University of Beirut	11
+Southern Methodist University	11
+Brigham Young University	11
+University of Delhi	10
+Wesleyan University	10
+Xidian University	10
+New Jersey Institute of Technology	10
+Katholieke Universiteit Leuven	10
+TU Wien	10
+TU Dortmund	10
+Technical University of Crete	10
+National and Kapodistrian University of Athens	10
+Southeast University	10
+University of Padua	10
+Augusta University	9
+University of Western Ontario	9
+Royal Institute of Technology	9
+University of Calcutta	9
+Kansas State University	9
+University of Kaiserslautern	9
+Technical University of Berlin	9
+Louisiana State University	9
+University College London	9
+Savitribai Phule Pune University	9
+Reed College	9
+University of Stuttgart	9
+Amirkabir University of Technology	9
+Anna University	9
+University of Electronic Science and Technology of China	9
+Eötvös Loránd University	9
+Bar-Ilan University	9
+University of Zagreb	9
+Nanyang Technological University	8
+University of Saskatchewan	8
+Moscow Institute of Physics and Technology	8
+Northwestern Polytechnical University	8
+Beijing Jiaotong University	8
+Jilin University	8
+Harvey Mudd College	8
+Heidelberg University	8
+Abilene Christian University	8
+Eindhoven University of Technology	8
+University of Warsaw	8
+University of New South Wales	8
+University of South Carolina	8
+Amherst College	8
+Aalto University School of Science	8
+Indian Institute of Technology (BHU) Varanasi	7
+Bucknell University	7
+Nanjing University of Posts and Telecommunications	7
+University of Ljubljana	7
+Bangalore University	7
+University of Louisiana at Lafayette	7
+Kyoto University	7
+University of Amsterdam	7
+University of Genoa	7
+South China University of Technology	7
+Tianjin University	7
+Ludwig Maximilian University of Munich	7
+École polytechnique	7
+Sichuan University	7
+Beijing Normal University	7
+Oberlin College	7
+Delft University of Technology	7
+City College of New York	7
+Tulane University	7
+University of Massachusetts	7
+University of Bonn	7
+Yonsei University	7
+University of Pisa	6
+National Autonomous University of Mexico	6
+Monterrey Institute of Technology and Higher Education	6
+University of Engineering and Technology	6
+Dalian University of Technology	6
+Warsaw University of Technology	6
+University of Paderborn	6
+University of Erlangen-Nuremberg	6
+City University of New York	6
+University of Regina	6
+University of Hong Kong	6
+National Chiao Tung University	6
+Middlebury College	6
+Portland State University	6
+Missouri University of Science and Technology	6
+The American University in Cairo	6
+Concordia University	6
+University of Sarajevo	6
+Renmin University of China	6
+University of Richmond	6
+Sun Yat-sen University	6
+University of Milan	6
+Indian Institute of Technology Roorkee	6
+University of Georgia	6
+University of Freiburg	6
+Clarkson University	6
+National Institute of Technology Karnataka	6
+College of Engineering, Guindy	6
+University of Ottawa	6
+Nankai University	6
+Cooper Union	6
+National Institute of Technology, Rourkela	6
+Federal University of Rio de Janeiro	6
+University of Hamburg	5
+University of California	5
+University of Maine	5
+Polish Academy of Sciences	5
+National Institute of Technology Calicut	5
+Brooklyn College	5
+State University of New York at Albany	5
+University of Zurich	5
+Max Planck Society	5
+University of Queensland	5
+Budapest University of Technology and Economics	5
+Dalhousie University	5
+Technical University of Cluj-Napoca	5
+Tongji University	5
+Iran University of Science and Technology	5
+Indian Institute of Science	5
+Miami University	5
+National Institute of Technology, Tiruchirappalli	5
+National Cheng Kung University	5
+University of Leeds	5
+Indian Institute of Technology Guwahati	5
+Carleton College	5
+Université Laval	5
+American University	5
+Queens College	5
+Soongsil University	5
+Shahid Beheshti University	5
+Olin College of Engineering	5
+Aix-Marseille University	5
+University of Tokyo	5
+Florida International University	5
+University of the Witwatersrand	5
+University of Idaho	5
+University of Missouri	5
+Lahore University of Management Sciences	5
+Helsinki University of Technology	5
+École normale supérieure	4
+Wake Forest University	4
+University of Miami	4
+California Polytechnic State University	4
+Politehnica University of Timișoara	4
+University of Chile	4
+Nanjing University of Aeronautics and Astronautics	4
+Kyungpook National University	4
+Taras Shevchenko National University of Kyiv	4
+National Tsing Hua University	4
+Pohang University of Science and Technology	4
+East China Normal University	4
+Pontifical Catholic University of Rio de Janeiro	4
+Calvin University	4
+Hefei University of Technology	4
+Mississippi State University	4
+Michigan Technological University	4
+Andhra University	4
+Smith College	4
+University of Adelaide	4
+San Diego State University	4
+University of Dundee	4
+Maharaja Sayajirao University of Baroda	4
+Xiamen University	4
+Technical University of Madrid	4
+Howard University	4
+Polytechnique Montréal	4
+Monash University	4
+Texas Tech University	4
+University of Paris	4
+University of Bergen	4
+University of Vermont	4
+University of Naples Federico II	4
+University of Bristol	4
+Czech Technical University in Prague	4
+Chalmers University of Technology	4
+University of Ulm	4
+University of North Texas	4
+University of York	4
+University of Cincinnati	4
+University of Sussex	4
+University of Cologne	4
+Oklahoma State University	4
+University of Warwick	4
+University of Memphis	4
+Cornell College	4
+Grenoble Institute of Technology	4
+Polytechnic University of Catalonia	4
+University of Geneva	4
+University of Grenoble	3
+University of Zaragoza	3
+University of Paris VI: Pierre-and-Marie-Curie University	3
+Tecnológico de Monterrey	3
+University of Oklahoma	3
+Inria	3
+Chinese Academy of Sciences	3
+Hasso Plattner Institute	3
+Northeastern University (China)	3
+Carleton University	3
+University of St Andrews	3
+University of New Brunswick	3
+University of Newcastle	3
+University of Puget Sound	3
+Bowdoin College	3
+University of Alaska Fairbanks	3
+DePaul University	3
+École nationale supérieure d'informatique et de mathématiques appliquées de Grenoble	3
+California State University	3
+Federal University of Minas Gerais	3
+Elon University	3
+Colgate University	3
+Luther College	3
+Visvesvaraya National Institute of Technology, Nagpur	3
+Northern Illinois University	3
+Grinnell College	3
+University of Science and Technology Beijing	3
+University of Koblenz and Landau	3
+Hong Kong Polytechnic University	3
+Lafayette College	3
+Wuhan University of Technology	3
+Universidad Nacional de Colombia	3
+Shiraz University	3
+University of Lisbon	3
+University of Novi Sad	3
+University of Wyoming	3
+Korea University	3
+Babeș-Bolyai University	3
+Tennessee Technological University	3
+Gujarat University	3
+Kent State University	3
+Pace University	3
+e	3
+University of Sydney	3
+Utah State University	3
+Utrecht University	3
+University of Hawaii	3
+University of Macedonia	3
+University of Applied Sciences Upper Austria	3
+Bowling Green State University	3
+Pomona College	3
+Sikkim Manipal Institute of Technology	3
+Ewha Womans University	3
+University of Jordan	3
+University of Ioannina	3
+Lanzhou University	3
+Osmania University	3
+Kuwait University	3
+Hope College	3
+Federal University of Rio Grande do Sul	3
+University of Canterbury	3
+Sungkyunkwan University	3
+Wheaton College	3
+University of Tübingen	3
+University of Bologna	3
+Saint Petersburg State University	3
+Riga Technical University	3
+University of Turin	3
+Goethe University Frankfurt	3
+University of London	3
+Auburn University	3
+Keio University	3
+University of Nice Sophia-Antipolis	3
+University of Southern Denmark	3
+University of Massachusetts Dartmouth	3
+Brunel University	3
+Escuela Superior Politecnica del Litoral	2
+University of Bordeaux	2
+University of Texas at El Paso	2
+Poznań University of Technology	2
+Instituto Superior Técnico	2
+University of Namur	2
+University of Genova	2
+University of Technology Malaysia	2
+Lund University	2
+University of Mannheim	2
+Technical University of Denmark	2
+Southern Illinois University	2
+Norwegian Institute of Technology	2
+University of Muenster	2
+Gdańsk University of Technology	2
+Wroclaw University of Science and Technology	2
+Leiden University	2
+University of São Paulo	2
+Rowan University	2
+University College Dublin	2
+Flinders University	2
+University of Jena	2
+University of Magdeburg	2
+University of Colombo	2
+Częstochowa University of Technology	2
+Pratt Institute	2
+China Agricultural University	2
+Tunis University	2
+University of São Paulo Escola Politecnica	2
+University of Padova	2
+Birla Institute of Technology & Science	2
+National University of Defense Technology	2
+University of Iceland	2
+California State University, Sacramento	2
+Loyola College	2
+Valdosta State University	2
+University of East Anglia	2
+University of Science Vietnam	2
+Korea Aerospace University	2
+Changsha University of Science and Technology	2
+Coimbatore Institute of Technology	2
+Athens University of Economics and Business	2
+Institute of Classical Archaeology	2
+Humboldt University of Berlin	2
+Saint Petersburg State Polytechnical University	2
+IIIT Hyderabad	2
+University of Pune	2
+West Virginia Wesleyan College	2
+Escuela Superior Latinoamericana de Informática	2
+Jacobs University Bremen	2
+Tyumen Industrial University	2
+Brandon University	2
+Federal University of Pernambuco	2
+Lincoln University	2
+Bloomsburg University of Pennsylvania	2
+American Friends of the Open University of Israel	2
+Belarusian State University	2
+University of Moratuwa	2
+Hangzhou Dianzi University	2
+Universidad de Lima	2
+Indian Statistical Institute	2
+Angelo State University	2
+Whitman College	2
+Maulana Azad National Institute of Technology, Bhopal	2
+Baden-Württemberg Cooperative State University	2
+Alexandru Ioan Cuza University	2
+Polytech Lille	2
+Seattle University	2
+Polytechnic University of Valencia	2
+Central South University	2
+Kalamazoo College	2
+Indian Institute of Engineering Science and Technology, Shibpur	2
+Earlham College	2
+Veermata Jijabai Technological Institute	2
+University of Ferrara	2
+Colorado College	2
+National University of Ireland	2
+University POLITEHNICA of Bucharest	2
+Messiah College	2
+University of Buenos Aires	2
+Macalester College	2
+Simón Bolívar University	2
+University of Western Australia	2
+University of Dayton	2
+University of Delhi - Hindu College	2
+Ranchi University	2
+Istanbul Technical University	2
+Delhi Technological University	2
+Ohio University	2
+Bogazici University	2
+Universidad de la República - Udelar	2
+Beijing University of Technology	2
+La Salle University	2
+University of Campinas	2
+Memorial University of Newfoundland	2
+University of Prince Edward Island	2
+Universidad Central de Venezuela	2
+University of Pretoria	2
+University of Bridgeport	2
+Lycee Descartes	2
+Trinity University	2
+University of Athens	2
+University of South Dakota	2
+Johannes Kepler University Linz	2
+Old Dominion University	2
+National Central University	2
+Thammasat University	2
+Lawrence University	2
+University of Detroit Mercy	2
+Universität Karlsruhe	2
+University of Redlands	2
+University of Cape Town	2
+California State University, Dominguez Hills	2
+University of the Andes	2
+Moscow State Institute of Electronics and Mathematics	2
+Technical University of Braunschweig	2
+Shenzhen University	2
+James Madison University	2
+National University of Patagonia San Juan Bosco	2
+Al Akhawayn University	2
+College of Charleston	2
+New College	2
+Allegheny College	2
+Technical University of Lisbon	2
+Western Michigan University	2
+Vassar College	2
+Isfahan University of Technology	2
+Hanoi University of Science and Technology	2
+University of the Philippines	2
+University of Debrecen	2
+Graz University of Technology	2
+University of Isfahan	2
+Centre College	2
+Morehouse College	2
+Institut Teknologi Bandung	2
+Banaras Hindu University	2
+Vistula University	2
+SRM Institute of Science and Technology	2
+Petroleum University of Technology	2
+Eastern Michigan University	2
+The Open University	2
+Evergreen State College	2
+National University of Sciences and Technology	2
+Texas State University	2
+IT University of Copenhagen	2
+Guangdong University of Technology	2
+Novosibirsk State University	2
+Universidade Federal do Ceará	2
+Bard College	2
+Youngstown State University	2
+University of Guelph	2
+Dhirubhai Ambani Institute of Information and Communication Technology	2
+University of Kentucky	2
+Waseda University	2
+Paris Diderot University	2
+University of Louisville	2
+Pontifical Catholic University of Chile	2
+Xi’an Jiaotong University	2
+Yeshiva University	2
+Gonzaga University	2
+King Abdullah University of Science and Technology	2
+Qatar Computing Research Institute	2
+California State Polytechnic University, Pomona	2
+Free University of Brussels	2
+Northern Arizona University	2
+University of California, Merced	2
+Steklov Institute of Mathematics	2
+Virginia Commonwealth University	2
+University of Florence	2
+University of Pavia	2
+University of Pavia (Italy)	2
+RWTH Aachen University	2
+Oxford University	2
+University of Minnesota-Twin Cities	2
+University of Chinese Academy of Sciences	2
+University of Oldenburg	2
+University of Tsukuba	2
+Florida Atlantic University	2
+Oakland University	2
+FernUniversität Hagen	2
+Russian Academy of Sciences	2
+Vrije Universiteit Amsterdam	2
+Oregon Graduate Center	2
+University of Colorado Denver	2
+University of Helsinki	2
+Trinity College Dublin	2
+University of Turku	2
+Freiberg University of Mining and Technology	2
+University of Paris-Sud	2
+University of Texas at San Antonio	2
+Institute of Mathematics of the PAS	2
+Chennai Mathematical Institute	2
+University of the Aegean	2
+University of Kiel	2
+University of Vienna	2
+FAU Erlangen-Nürnberg 	2
+University of Trento	2
+University of Minnesota Morris	1
+State University of New York at Stony Brook	1
+University of Udine	1
+Sanford-Burnham Medical Research Institute	1
+Joseph Fourier University	1
+Tohoku University	1
+University of Birmingham	1
+Ural State University	1
+Oregon Health & Science University	1
+Università della Svizzera italiana	1
+University of Kent	1
+Jinan University	1
+University of Lancaster	1
+Watson School of Biological Sciences	1
+V.A. Trapeznikov Institute of Control Sciences	1
+KTH Royal Institute of Technology	1
+Queen's University Belfast	1
+Ensenada Center for Scientific Research and Higher Education	1
+Katholieke Universiteit Nijmegen	1
+École nationale supérieure de l'aéronautique et de l'espace	1
+University of Malta	1
+Lebanese University	1
+Hacettepe University	1
+University of Milan-Bicocca	1
+Andes University	1
+North Dakota State University	1
+University of Massachusetts Boston	1
+University of Szeged	1
+University of Manchester	1
+Federal University of Paraná	1
+Merchant LogoTechnische Universität Darmstadt	1
+University of Arkansas Fayetteville	1
+University of Bern	1
+University of Strasbourg	1
+U	1
+Shanghai Institute of Biochemistry	1
+College of Engineering, Trivandrum	1
+Humboldt State University	1
+Eastern Washington University	1
+Tor Vergata University of Rome	1
+Newcastle University	1
+Howard	1
+Sapientia University	1
+Hashemite University	1
+B.M.S. College of Engineering	1
+Pondicherry University	1
+Alfred University	1
+Tehran Polytechnic	1
+Massachusetts Institute of Technology 	1
+Chestnut Hill College	1
+Indian Institute of Technology, Delhi 	1
+University of Technology of Compiègne	1
+Siena College	1
+National Institute of Technology, Warangal	1
+St. John’s College	1
+University of Bremen	1
+Pondicherry Engineering College	1
+University of West Florida	1
+Guru Gobind Singh Indraprastha University	1
+University of the West Indies	1
+Colby College	1
+Punjab Technical University	1
+Mary Washington College	1
+Technical University of Sofia	1
+Jawaharlal Nehru Technological University	1
+Abadan Institute of Technology	1
+RFT Fernmeldewerk Leipzig	1
+Randolph-Macon College	1
+University of Michigan-Dearborn	1
+University of Minnesota Duluth	1
+College of Engineering Guindy	1
+Instituto Tecnologico Autonomo de Mexico	1
+University of Leipzig	1
+Victoria University of Wellington	1
+Technical University of Kiev	1
+Chongqing University	1
+Dickinson College	1
+École nationale d'ingénieurs de Brest	1
+Appalachian State University	1
+King's College London	1
+ Drexel University	1
+Truman State University	1
+University of Windsor	1
+Kyung Hee University	1
+Dharamsinh Desai University	1
+Heilongjiang University	1
+University of Haifa	1
+Houghton College	1
+State University of New York at Brockport	1
+Universidad de Lima, and George Washington University	1
+Qingdao University of Technology	1
+Shahed University	1
+Universidade Federal de Minas Gerais	1
+Ruhr University Bochum	1
+Nanjing University of Science and Technology	1
+Nanjing University of Chemical Technology	1
+Ananda College	1
+Mines ParisTech	1
+Universidade Federal do Para	1
+University of St. Thomas	1
+University of Toulon	1
+Ohio Wesleyan University	1
+Slovak University of Technology in Bratislava	1
+Morehead State University	1
+National Chengchi University	1
+Sir Syed CASE Institute of Technology	1
+Durham University	1
+Barry University	1
+Leibniz University Hannover	1
+Darthmouth College	1
+University of Alabama at Birmingham	1
+École nationale supérieure d'électricité et de mécanique	1
+Federal University of Rio de Janeiro, and IMPA	1
+Ukrainian Physics and Mathematics Lyceum of Kiev University	1
+École nationale supérieure d'informatique pour l'industrie et l'entreprise	1
+Paris Dauphine University	1
+Northwest Normal University	1
+United States Army Academy	1
+University of Malaya	1
+Universitas Gadjah Mada	1
+Pacific Northwest College of Art	1
+Damascus University	1
+Lanzhow University	1
+California State University, Long Beach	1
+Millersville University of Pennsylvania	1
+Qingdao University	1
+Tianjin University of Finance and Economics	1
+Institute for Beam Physics and Technology	1
+Shiv Nadar University	1
+Technical University of Dresden	1
+Telecom ParisTech	1
+Télécom ParisTech	1
+Autonomous University of Baja California	1
+University Sts. Cyril and Methodius	1
+Western Washington University	1
+TU-Berlin	1
+FMV Isik University	1
+Dwarkadas J. Sanghvi College of Engineering	1
+Yanshan University	1
+Anna University, Chennai	1
+Moody Bible Institute	1
+Changsha Institute of Technology	1
+University of Seoul	1
+Mansoura University	1
+University of Nebraska Omaha	1
+Escuela Superior Politécnica del Litoral	1
+University of Dallas	1
+University of Hartford	1
+Gannon University	1
+Underwood International College	1
+New Orleans University	1
+TU Dresden	1
+Villanova University	1
+ University of Maryland	1
+University of Hildesheim	1
+Ajou University	1
+The Lebanese University	1
+Leibniz University Hanover	1
+Háskóli Íslands	1
+REC Tiruchirapall	1
+National Taipei University of Technology	1
+Università di Catania	1
+International Hellenic University	1
+Universidad Nacional de La Plata	1
+West Bengal University of Technology 	1
+Acadia University	1
+Coventry University	1
+ Osmania University	1
+Hebei University of Technology	1
+Università di Roma La Sapienza	1
+The George Washington University	1
+Unidad Xochimilco	1
+China University of Geosciences	1
+Aristotle University of Thessaloniki,	1
+China University of Mining and Technology	1
+Jagiellonian University	1
+The Academic College of Tel Aviv-Yaffo	1
+Kurukshetra University	1
+Shanghai University of Science and Technology	1
+Zhejiang Gongshang University	1
+Regis University 	1
+Coe College	1
+Universidad Politécnica de Valencia	1
+Obafemi Awolowo University	1
+Virginia Polytechnic Institute & State University	1
+University of Northern Colorado	1
+Amrita University	1
+University of Missouri Columbia	1
+Tribhuvan University, Nepal	1
+Taylor University	1
+Indian Institute of Technology, Kharagpur	1
+lucknow	1
+Marquette University	1
+Tougaloo College	1
+Universidad Metropolitana	1
+Sankt-Peterburgskiy Politekhnicheskiy Universitet Petra Velikogo	1
+Aston University	1
+Knox College	1
+Monmouth College	1
+IIT-Varanasi (Benaras Hindu University)	1
+The University of the Arts	1
+Federal University of Paraná in Curitiba, Brazil	1
+McGill	1
+International Institute of Information Technology, Hyderabad	1
+Polytechnic University of Bucharest	1
+Maharishi International University	1
+Ecole Alsacienne	1
+University of Mysore	1
+Guizhou University	1
+Odessa University	1
+Oil & Gas University of Ploiești	1
+Birla Institute of Technology and Science, Pilani	1
+Nebraska Wesleyan University	1
+École Centrale Paris	1
+Tunghai University	1
+La Roche College	1
+Erasmus University Rotterdam	1
+ Sharif University of Technology	1
+King Fahd University of Petroleum and Minerals	1
+Shahjalal University of Science and Technology	1
+Thiagarajar College of Engineering	1
+The Oxford College of Engineering, Bangalore	1
+University College Cork	1
+Alagappa Chettiar College of Engineering and Technology	1
+M. S. Ramaiah Institute of Technology	1
+Universidade Católica de Petrópolis	1
+The College of New Jersey	1
+Hasso Platner Institute	1
+Radcliffe College	1
+Universidade do Estado do Rio de Janeiro	1
+University of Puerto Rico-Rio Piedras	1
+University of Oviedo	1
+Supélec	1
+Parsons The New School for Design	1
+Hamilton College	1
+Western Kentucky University	1
+Hanover College	1
+Sookmyung Women's University	1
+Duquesne University	1
+Sambalpur University	1
+Northeast Normal University	1
+Scuola Normale Superiore	1
+Saint Petersburg State University of Information Technologies, Mechanics and Optics	1
+Instituto Tecnológico de Saltillo	1
+Winona State University	1
+Mass	1
+Hong Kong Baptist University	1
+New University of Lisbon	1
+University of Otago	1
+Tianjin Normal University	1
+South China Agricultural University	1
+Beijing Information Technology Institute	1
+Radboud University Nijmegen	1
+University of Passau	1
+Universidad Iberoamericana	1
+National University of Mar del Plata	1
+Netaji Subhas Institute of Technology	1
+Beijing University	1
+China Medical University	1
+Mount Holyoke College	1
+University of Technology	1
+University of New Orleans	1
+École nationale supérieure des mines de Nancy	1
+University of Wisconsin-Eau Claire	1
+ESIEE Amiens	1
+nanjinaNanjing University of Posts and Telecommunications	1
+Hampshire College	1
+Loras College	1
+University of Peradeniya	1
+EPFL	1
+Harbin Engineering University	1
+University of Esfahan	1
+Ecole Nationale Supérieure d'Informatique	1
+Jawaharlal Nehru National College of Engineering	1
+Ege University	1
+Winthrop University	1
+Jordan University of Science and Technology	1
+University of Indianapolis	1
+Kingston University	1
+Ricardo Palma University	1
+Technical University of Cluj Napoca	1
+Hebei Normal University	1
+GD College, Damoh, MP, India	1
+USTHB Algiers	1
+Universidad Nacional Pedro Henríquez Ureña	1
+Princeton University 	1
+University of Melbourne	1
+University of Mumbai, Mumbai, India	1
+ Instituto Superior Técnico	1
+Universidad Blas Pascal	1
+International Institute of Information Technology, Bangalore	1
+Maharaja Agrasen Institute of Technology	1
+Quinnipiac University	1
+Kharazmi University	1
+Universidade Lusíada de Angola	1
+University of Costa Rica	1
+Carlos III University of Madrid	1
+Haverford College	1
+University of Santiago	1
+California State University, East Bay	1
+Johannes Gutenberg University	1
+Johannes Gutenberg University Mainz	1
+Universidad Simon Bolivar	1
+Scripps College	1
+Occidental College	1
+Christian Brothers University	1
+Hunan University	1
+Qufu Normal University	1
+Islamic Azad University Central Tehran Branch	1
+Universidad Nacional de Ingenieria Lima	1
+Guangxi University	1
+The Hashemite University	1
+École Centrale de Lille	1
+National University of Kharkiv	1
+Jiangnan University	1
+Indian Institute of Technology, Dhandbad	1
+City University of Hong Kong	1
+Union College	1
+Hofstra University	1
+Chengdu University of Science and Technology	1
+Xi’an Telecommunication Institute	1
+Middle Tennessee State University	1
+Henan University	1
+University of Karachi	1
+University of Bari	1
+Romanian-American University	1
+Emporia State University	1
+K.J.Somaiya College of Engineering	1
+Cyprus College	1
+Panjab University	1
+National Autonomous University of Nicaragua	1
+Northeastern University 	1
+Democritus University of Thrace	1
+Autonomous University of Chihuahua	1
+Maulana Abul Kalam Azad University of Technology	1
+Huazhong University of Science & Technology	1
+Jaypee Institute of Information Technology	1
+Tel-Aviv University	1
+North Park University	1
+ National Technical University of Athens	1
+College of Engineering, Pune	1
+Spelman College	1
+Veer Narmad South Gujarat University	1
+Saint Louis University	1
+Ferdowsi University of Mashhad	1
+University of Reading	1
+Embry-Riddle Aeronautical University	1
+Addis Ababa University 	1
+Alma College	1
+West Bengal University of Technology	1
+University of Wollongong	1
+Central University of Venezuela	1
+Aurora University	1
+university of nis	1
+Haldia Institute of Technology	1
+University of Calicut	1
+University of Natal	1
+Hamadan University	1
+Cuza University	1
+Ghent University	1
+B.M.S. College for Women	1
+Sewanee: The University of the South	1
+High Point University	1
+Faculdade de Computação	1
+Universidad de Guadalajara 	1
+Hendrix College	1
+Dr. A.P.J. Abdul Kalam Technical University	1
+Southwest Jiaotong University	1
+Federal University of Rio Grande do Norte	1
+Skidmore College	1
+North Georgia College & State University	1
+CentraleSupélec	1
+LD College of Engineering	1
+Sri Sathya Sai Institute of Higher Learning	1
+St. Thomas' College of Engineering & Technology	1
+Western Carolina University	1
+Shandong University of Science and Technology	1
+Fuzhou University	1
+Deakin University	1
+Trinity College	1
+Chicago State University	1
+University of Mount Union	1
+Ithaca College	1
+Istanbul Teknik Universitesi	1
+University of Algiers	1
+Konaseema Institute of Medical Sciences (B.Sc) MLT, Amalapuram	1
+Ball State University	1
+Ateneo de Manila University	1
+Sharif University of Technology, Tehran, Iran	1
+École des Ponts ParisTech	1
+Sonoma State University	1
+National Institute of Technology, Allahabad	1
+University of Brasília	1
+Shandong University 	1
+Università Bocconi 	1
+Ecole centrale de Lyon	1
+Webster University	1
+Ho Chi Minh City University of Technology and Education	1
+Saint Peter's University	1
+K.N. Toosi University of Technology	1
+Southern Polytechnic State University	1
+University of Lübeck	1
+UVSQ Université de Versailles Saint-Quentin-en-Yvelines	1
+Universitatea din Craiova	1
+Comenius University in Bratislava	1
+The University of Bonn	1
+Yıldız Technical University	1
+University of South Alabama	1
+Kean University	1
+South Carolina State University	1
+Zhengzhou University	1
+Christian-Albrechts-University	1
+University of Engineering and Technology, Peshawar, Pakistan	1
+Austin Peay State University	1
+Westminster College	1
+Indian institute of Technology	1
+University of Dhaka	1
+Federal University of Sergipe	1
+University of Michoacan	1
+Università Tor Vergata	1
+Faculté polytechnique de Mons	1
+Florida A&M University	1
+University of Wroclaw	1
+Telecom BCN	1
+University of Nigeria	1
+National University of Uzbekistan	1
+Tokyo Gakugei University	1
+Saint Vincent College	1
+New Mexico Institute of Mining and Technology	1
+Myongji University	1
+North China Electric Power University	1
+Universidad Mayor de San Andres	1
+Mahatma Gandhi Institute of Technology	1
+Louisiana Tech University	1
+University of Toledo	1
+Bryn Mawr College	1
+Florida Southern College	1
+USTHB, Algeria	1
+National Engineering School of Tunis	1
+National Polytechnic School	1
+Islamic Azad University	1
+Universidad Politécnica de Madrid	1
+Madurai Kamaraj University	1
+University of Ceylon	1
+Bolivarian Military Technical Academy	1
+South Ural State University	1
+Wilkes University	1
+Laval University	1
+Open University	1
+University of Mary Washington	1
+Universidade Federal de Mato Grosso do Sul	1
+East China University of Science and Technology	1
+East Tennessee State University	1
+National University of Computer & Emerging Sciences	1
+University of Auckland, New Zealand	1
+Universidad Católica de Córdoba, Facultad de Educación	1
+Konkuk University	1
+Trinity Western University	1
+Burg Giebichenstein University of Art and Design	1
+University of São Paulo Instituto Oceanografico	1
+Tavrida National V.I. Vernadsky University	1
+St. Francis Xavier University	1
+University of Erlangen	1
+Public University of Navarre	1
+Khajeh Nasir Toosi University of Technology	1
+University of Evansville	1
+Davidson College	1
+State University of New York at Plattsburgh	1
+University of Provence - Aix-Marseille I	1
+Sree Chitra Thirunal College of Engineering	1
+Visvesvaraya National Institute of Technology	1
+University of Northern Iowa	1
+Vietnam National University, Hanoi	1
+Illinois Wesleyan University	1
+Awadhesh Pratap Singh University	1
+Télécom Paris	1
+University of Southern Queensland	1
+Baskent University	1
+Sabancı University	1
+University of Benin	1
+Kyonggi University	1
+Swiss Federal Institute of Technology	1
+University of Vilnius	1
+Universidad del Norte	1
+The Catholic University of America	1
+Sarah Lawrence College	1
+Manhattan College	1
+University of Mü	1
+London School of Economics and Political Science	1
+College of the Holy Cross	1
+Porto University	1
+Universidad Javeriana	1
+Delft University	1
+University of Wisconsin-La Crosse	1
+Dublin City University	1
+Inha University	1
+PES University	1
+Valparaiso University	1
+BITS Hyderabad	1
+Linköping University	1
+College of Staten Island	1
+University of Puerto Rico	1
+St. Xavier's College	1
+University of Parma	1
+Ramapo College	1
+PEC University of Technology	1
+Henan Normal University	1
+Simmons University	1
+Saint Petersburg State Electrotechnical University	1
+Indian Institute of Technology	1
+University of Basel	1
+Technical University of Iasi 	1
+Georgia Southern University	1
+Badji Mokhtar Annaba University	1
+United States Naval Academy	1
+Motilal Nehru National Institute Of Technology	1
+University of Surrey	1
+Philipps University Marburg	1
+University of Lugano	1
+Erdem Biyik	1
+New York University Shanghai	1
+Singapore University of Technology and Design	1
+Texas A&M University, Kingsville	1
+ASU	1
+Bocconi University	1
+Ibrahim Numanagic	1
+Hobart and William Smith Colleges	1
+Goldsmiths, University of London	1
+Northwest A&F University	1
+Chung Yuan Christian University	1
+University of San Francisco	1
+University of Granada	1
+University of Missouri-Kansas City	1
+ IT University of Copenhagen	1
+ University of Arkansas Fayetteville	1
+Université Côte d'Azur	1
+Indiana University	1
+University of Groningen	1
+University of Texas at Dallas 	1
+University of Colorado, Colorado Springs	1
+Institute Of Technology Of Metals	1
+University of Brighton	1
+University of the West of England, Bristol	1
+The Robert Gordon University	1
+Universidad Federal de Minas Gerais	1
+Notre Dame de Namur University	1
+University of Washington, Seattle	1
+Glushkov Institute of Cybernetics	1
+École Polytechnique Fédérale de Lausanne	1
+ Syracuse University	1
+University of Alabama	1
+KU Leuven and Ghent University	1
+Southern Cross University	1
+University of Orleans, France	1
+University of Washington 	1
+MIT	1
+University of Salerno	1
+Uppsala University	1
+University of Essex	1
+Singapore Management University	1
+ University of Massachusetts at Amherst	1
+Université Pierre et Marie Curie	1
+Michigan State University d	1
+Montana State University	1
+University of Southern California 	1
+Hasso Plattner Institute, Germany	1
+Queensland University of Technology	1
+Indiana University 	1
+Case Western University	1
+Bielefeld University	1
+Tilburg University	1
+University of Sheffield	1
+University of Technology Sydney	1
+École normale supérieure de Lyon	1
+City, University of London	1
+Sant'Anna School of Advanced Studies	1
+University of Alabama, Tuscaloosa	1
+Freie Universität Berlin	1
+University of Massachusetts Lowell	1
+Frankfurt University of Applied Sciences	1
+Umeå University	1
+Florida Institute of Technology	1
+Phillips University Marburg	1
+National Polytechnic Institute of Toulouse	1
+University of California, Berkeley 	1
+University of California, B	1
+Technische Universität Berlin	1
+University of Munich	1
+Hungarian Academy of Sciences	1
+University of Nottingham	1
+Swiss Federal Institute of Technology Lausanne	1
+Louis Pasteur University	1
+National Institute of Astrophysics, Optics and Electronics	1
+Tekniska Läroverkets Kamratförbund r.f.	1
+College of William and Mary 	1
+Vienna University of Technology	1

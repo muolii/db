@@ -1,0 +1,797 @@
+--- Discrepancy Report ---
+
+=== AUTOMATIC FIXES (Apply these changes) ===
+
+FIX: Correct Adil Ahmad (Row 2) column 'university' from 'ASU' to 'Arizona State University' (Score: 2.00)
+
+FIX: Correct Adam Block (Row 752) column 'doctorate' from 'MIT' to 'Massachusetts Institute of Technology' (Score: 2.00)
+
+FIX: Correct Oana Balmau (Row 1833) column 'bachelors' from 'EPFL' to 'Ã‰cole polytechnique fÃ©dÃ©rale de Lausanne' (Score: 2.00)
+
+FIX: Correct Philippos Mordohai (Row 3089) column 'bachelors' from 'Aristotle University of Thessaloniki,' to 'Aristotle University of Thessaloniki' (Score: 0.99)
+
+FIX: Correct Yasemin Acar (Row 1189) column 'doctorate' from 'Phillips University Marburg' to 'Philipps University Marburg' (Score: 0.99)
+
+FIX: Correct Mehrdad Mahdavi (Row 2486) column 'doctorate' from 'Michigan State University d' to 'Michigan State University' (Score: 0.99)
+
+FIX: Correct Sujeet Shenoi (Row 6008) column 'bachelors' from 'Indian institute of Technology' to 'Indian Institute of Technology' (Score: 0.97)
+
+FIX: Correct Calvin C. Newport (Row 1190) column 'bachelors' from 'Darthmouth College' to 'Dartmouth College' (Score: 0.97)
+
+FIX: Correct Hao Liu (Row 427) column 'doctorate' from 'University of California, B' to 'University of California, Davis' (Score: 0.96)
+
+FIX: Correct Adriana Schulz (Row 243) column 'bachelors' from 'Federal University of Rio de Janeiro, and IMPA' to 'Federal University of Rio de Janeiro' (Score: 0.96)
+
+FIX: Correct Jin Tian (Row 1547) column 'doctorate' from 'University of California' to 'University of California, Davis' (Score: 0.95)
+
+FIX: Correct Tuan Le (Row 1943) column 'bachelors' from 'University of Technology' to 'University of Technology Sydney' (Score: 0.95)
+
+FIX: Correct Alfonso Cardenas (Row 3980) column 'doctorate' from 'University of California' to 'University of California, Davis' (Score: 0.95)
+
+FIX: Correct Leonard McMillan (Row 5248) column 'doctorate' from 'University of California' to 'University of California, Davis' (Score: 0.95)
+
+FIX: Correct Frank H. Collins (Row 5314) column 'doctorate' from 'University of California' to 'University of California, Davis' (Score: 0.95)
+
+FIX: Correct Frank H. Collins (Row 5314) column 'bachelors' from 'University of California' to 'University of California, Davis' (Score: 0.95)
+
+FIX: Correct Alexandra Ion (Row 338) column 'doctorate' from 'Hasso Plattner Institute, Germany' to 'Hasso Plattner Institute' (Score: 0.95)
+
+FIX: Correct Tim Kraska (Row 1783) column 'bachelors' from 'University of Mü' to 'University of Maine' (Score: 0.95)
+
+FIX: Correct Dominik Moritz (Row 401) column 'bachelors' from 'Hasso Platner Institute' to 'Hasso Plattner Institute' (Score: 0.94)
+
+FIX: Correct El Kindi Rezig (Row 6028) column 'bachelors' from 'USTHB, Algeria' to 'USTHB Algiers' (Score: 0.94)
+
+FIX: Correct Hamed Hassani (Row 5388) column 'bachelors' from 'Sharif University of Technology, Tehran, Iran' to 'Sharif University of Technology' (Score: 0.94)
+
+FIX: Correct Arslan Khan (Row 2453) column 'bachelors' from 'University of Engineering and Technology' to 'University of Engineering and Technology, Peshawar, Pakistan' (Score: 0.93)
+
+FIX: Correct Fawad Ahmad (Row 2804) column 'bachelors' from 'University of Engineering and Technology' to 'University of Engineering and Technology, Peshawar, Pakistan' (Score: 0.93)
+
+FIX: Correct M. Salman Asif (Row 3941) column 'bachelors' from 'University of Engineering and Technology' to 'University of Engineering and Technology, Peshawar, Pakistan' (Score: 0.93)
+
+FIX: Correct Ali Anwar (Row 5101) column 'bachelors' from 'University of Engineering and Technology' to 'University of Engineering and Technology, Peshawar, Pakistan' (Score: 0.93)
+
+FIX: Correct Ishfaq Ahmad (Row 5707) column 'bachelors' from 'University of Engineering and Technology' to 'University of Engineering and Technology, Peshawar, Pakistan' (Score: 0.93)
+
+FIX: Correct Ali Raza Butt (Row 6547) column 'bachelors' from 'University of Engineering and Technology' to 'University of Engineering and Technology, Peshawar, Pakistan' (Score: 0.93)
+
+FIX: Correct Adji Bousso Dieng (Row 2523) column 'bachelors' from 'Telecom ParisTech' to 'Télécom ParisTech' (Score: 0.93)
+
+FIX: Correct Jose Lugo-Martinez (Row 464) column 'doctorate' from 'Indiana University' to 'Indiana University Bloomington' (Score: 0.92)
+
+FIX: Correct Sushil Louis (Row 5200) column 'doctorate' from 'Indiana University' to 'Indiana University Bloomington' (Score: 0.92)
+
+FIX: Correct Adwait Nadkarni (Row 687) column 'bachelors' from 'University of Mumbai, Mumbai, India' to 'University of Mumbai' (Score: 0.91)
+
+FIX: Correct Olgica Milenkovic (Row 4693) column 'bachelors' from 'university of nis' to 'University of Pisa' (Score: 0.91)
+
+FIX: Correct Jean Honorio (Row 2641) column 'bachelors' from 'Universidad de Lima, and George Washington University' to 'Universidad de Lima' (Score: 0.87)
+
+FIX: Correct Steve Homer (Row 213) column 'bachelors' from 'Howard' to 'Howard University' (Score: 0.87)
+
+FIX: Correct Eli Yablonovitch (Row 3645) column 'bachelors' from 'McGill' to 'McGill University' (Score: 0.87)
+
+
+=== MANUAL REVIEW REQUIRED ===
+
+--- Duplicate Names ---
+
+CHECK: (Row 9) Duplicate name 'Aviral Shrivastava' found. Also appears on row(s): 174
+
+CHECK: (Row 36) Duplicate name 'Jeff Huang' found. Also appears on row(s): 3243
+
+CHECK: (Row 38) Duplicate name 'Jianliang Wu' found. Also appears on row(s): 2934
+
+CHECK: (Row 41) Duplicate name 'Jingrui He' found. Also appears on row(s): 4658
+
+CHECK: (Row 174) Duplicate name 'Aviral Shrivastava' found. Also appears on row(s): 9
+
+CHECK: (Row 209) Duplicate name 'Robert Walls' found. Also appears on row(s): 6745
+
+CHECK: (Row 221) Duplicate name 'Yuxin Chen' found. Also appears on row(s): 4289
+
+CHECK: (Row 307) Duplicate name 'Erin Brady' found. Also appears on row(s): 1477
+
+CHECK: (Row 309) Duplicate name 'Funda Ergün' found. Also appears on row(s): 1482
+
+CHECK: (Row 310) Duplicate name 'Georgia Gkioxari' found. Also appears on row(s): 311
+
+CHECK: (Row 311) Duplicate name 'Georgia Gkioxari' found. Also appears on row(s): 310
+
+CHECK: (Row 373) Duplicate name 'Changliu Liu' found. Also appears on row(s): 374
+
+CHECK: (Row 374) Duplicate name 'Changliu Liu' found. Also appears on row(s): 373
+
+CHECK: (Row 419) Duplicate name 'Geoffrey Brown' found. Also appears on row(s): 1483
+
+CHECK: (Row 457) Duplicate name 'Jignesh M. Patel' found. Also appears on row(s): 458
+
+CHECK: (Row 458) Duplicate name 'Jignesh M. Patel' found. Also appears on row(s): 457
+
+CHECK: (Row 534) Duplicate name 'Pravesh Kothari' found. Also appears on row(s): 535
+
+CHECK: (Row 535) Duplicate name 'Pravesh Kothari' found. Also appears on row(s): 534
+
+CHECK: (Row 597) Duplicate name 'Xin Li' found. Also appears on row(s): 1614
+
+CHECK: (Row 598) Duplicate name 'Yang Liu' found. Also appears on row(s): 4182, 5857
+
+CHECK: (Row 623) Duplicate name 'Soumya Ray' found. Also appears on row(s): 624
+
+CHECK: (Row 624) Duplicate name 'Soumya Ray' found. Also appears on row(s): 623
+
+CHECK: (Row 669) Duplicate name 'Rong Ge' found. Also appears on row(s): 1027
+
+CHECK: (Row 676) Duplicate name 'Siyu Huang' found. Also appears on row(s): 677
+
+CHECK: (Row 677) Duplicate name 'Siyu Huang' found. Also appears on row(s): 676
+
+CHECK: (Row 679) Duplicate name 'Timothy A. Davis' found. Also appears on row(s): 3282
+
+CHECK: (Row 683) Duplicate name 'Zhenkai Zhang' found. Also appears on row(s): 684
+
+CHECK: (Row 684) Duplicate name 'Zhenkai Zhang' found. Also appears on row(s): 683
+
+CHECK: (Row 685) Duplicate name 'Adwait Jog' found. Also appears on row(s): 6091, 6092
+
+CHECK: (Row 686) Duplicate name 'Adwait Nadkarni' found. Also appears on row(s): 687
+
+CHECK: (Row 687) Duplicate name 'Adwait Nadkarni' found. Also appears on row(s): 686
+
+CHECK: (Row 712) Duplicate name 'Yifan Sun' found. Also appears on row(s): 3163
+
+CHECK: (Row 802) Duplicate name 'Richard Zemel' found. Also appears on row(s): 803
+
+CHECK: (Row 803) Duplicate name 'Richard Zemel' found. Also appears on row(s): 802
+
+CHECK: (Row 923) Duplicate name 'Sainyam Galhotra' found. Also appears on row(s): 924
+
+CHECK: (Row 924) Duplicate name 'Sainyam Galhotra' found. Also appears on row(s): 923
+
+CHECK: (Row 971) Duplicate name 'David E. Breen' found. Also appears on row(s): 972
+
+CHECK: (Row 972) Duplicate name 'David E. Breen' found. Also appears on row(s): 971
+
+CHECK: (Row 974) Duplicate name 'Emmanouil Pountourakis' found. Also appears on row(s): 975
+
+CHECK: (Row 975) Duplicate name 'Emmanouil Pountourakis' found. Also appears on row(s): 974
+
+CHECK: (Row 976) Duplicate name 'Geoffrey Mainland' found. Also appears on row(s): 977
+
+CHECK: (Row 977) Duplicate name 'Geoffrey Mainland' found. Also appears on row(s): 976
+
+CHECK: (Row 985) Duplicate name 'Yue Zhang' found. Also appears on row(s): 2446
+
+CHECK: (Row 1000) Duplicate name 'David E. Carlson' found. Also appears on row(s): 1001, 1002
+
+CHECK: (Row 1001) Duplicate name 'David E. Carlson' found. Also appears on row(s): 1000, 1002
+
+CHECK: (Row 1002) Duplicate name 'David E. Carlson' found. Also appears on row(s): 1000, 1001
+
+CHECK: (Row 1011) Duplicate name 'Kartik Nayak' found. Also appears on row(s): 1012
+
+CHECK: (Row 1012) Duplicate name 'Kartik Nayak' found. Also appears on row(s): 1011
+
+CHECK: (Row 1016) Duplicate name 'Lisa Wu' found. Also appears on row(s): 1017
+
+CHECK: (Row 1017) Duplicate name 'Lisa Wu' found. Also appears on row(s): 1016
+
+CHECK: (Row 1027) Duplicate name 'Rong Ge' found. Also appears on row(s): 669
+
+CHECK: (Row 1046) Duplicate name 'Fei Liu' found. Also appears on row(s): 4198
+
+CHECK: (Row 1062) Duplicate name 'Alan Kuhnle' found. Also appears on row(s): 3212
+
+CHECK: (Row 1070) Duplicate name 'Jiawei Zhang' found. Also appears on row(s): 3737
+
+CHECK: (Row 1138) Duplicate name 'Kinga Dobolyi' found. Also appears on row(s): 1180
+
+CHECK: (Row 1143) Duplicate name 'Mingrui Liu' found. Also appears on row(s): 1144
+
+CHECK: (Row 1144) Duplicate name 'Mingrui Liu' found. Also appears on row(s): 1143
+
+CHECK: (Row 1170) Duplicate name 'Bhagirath Narahari' found. Also appears on row(s): 5371
+
+CHECK: (Row 1180) Duplicate name 'Kinga Dobolyi' found. Also appears on row(s): 1138
+
+CHECK: (Row 1185) Duplicate name 'Sibin Mohan' found. Also appears on row(s): 4720
+
+CHECK: (Row 1188) Duplicate name 'Yasemin Acar' found. Also appears on row(s): 1189
+
+CHECK: (Row 1189) Duplicate name 'Yasemin Acar' found. Also appears on row(s): 1188
+
+CHECK: (Row 1209) Duplicate name 'Wenchao Zhou' found. Also appears on row(s): 1210
+
+CHECK: (Row 1210) Duplicate name 'Wenchao Zhou' found. Also appears on row(s): 1209
+
+CHECK: (Row 1258) Duplicate name 'Duen Horng (Polo) Chau' found. Also appears on row(s): 1259
+
+CHECK: (Row 1259) Duplicate name 'Duen Horng (Polo) Chau' found. Also appears on row(s): 1258
+
+CHECK: (Row 1273) Duplicate name 'Humphrey Shi' found. Also appears on row(s): 1818
+
+CHECK: (Row 1372) Duplicate name '[delete-duplicate]' found. Also appears on row(s): 3074, 4605, 4742, 6392
+
+CHECK: (Row 1385) Duplicate name 'David M. Brooks' found. Also appears on row(s): 1386
+
+CHECK: (Row 1386) Duplicate name 'David M. Brooks' found. Also appears on row(s): 1385
+
+CHECK: (Row 1410) Duplicate name 'Ming Li' found. Also appears on row(s): 6345
+
+CHECK: (Row 1413) Duplicate name 'Ryan P. Adams' found. Also appears on row(s): 2595
+
+CHECK: (Row 1433) Duplicate name 'Gady Agam' found. Also appears on row(s): 1434
+
+CHECK: (Row 1434) Duplicate name 'Gady Agam' found. Also appears on row(s): 1433
+
+CHECK: (Row 1436) Duplicate name 'Ioan Raicu' found. Also appears on row(s): 1437
+
+CHECK: (Row 1437) Duplicate name 'Ioan Raicu' found. Also appears on row(s): 1436
+
+CHECK: (Row 1439) Duplicate name 'Kyle C. Hale' found. Also appears on row(s): 2412
+
+CHECK: (Row 1440) Duplicate name 'Lance Fortnow' found. Also appears on row(s): 1441
+
+CHECK: (Row 1441) Duplicate name 'Lance Fortnow' found. Also appears on row(s): 1440
+
+CHECK: (Row 1451) Duplicate name 'Yang Xu' found. Also appears on row(s): 5991
+
+CHECK: (Row 1469) Duplicate name 'Daniel P. Friedman' found. Also appears on row(s): 2392
+
+CHECK: (Row 1477) Duplicate name 'Erin Brady' found. Also appears on row(s): 307
+
+CHECK: (Row 1480) Duplicate name 'Filippo Menczer' found. Also appears on row(s): 1481
+
+CHECK: (Row 1481) Duplicate name 'Filippo Menczer' found. Also appears on row(s): 1480
+
+CHECK: (Row 1482) Duplicate name 'Funda Ergün' found. Also appears on row(s): 309
+
+CHECK: (Row 1483) Duplicate name 'Geoffrey Brown' found. Also appears on row(s): 419
+
+CHECK: (Row 1547) Duplicate name 'Jin Tian' found. Also appears on row(s): 2646, 2647
+
+CHECK: (Row 1614) Duplicate name 'Xin Li' found. Also appears on row(s): 597
+
+CHECK: (Row 1634) Duplicate name 'Jeff Trinkle' found. Also appears on row(s): 2733
+
+CHECK: (Row 1656) Duplicate name 'Bailey Flanigan' found. Also appears on row(s): 1657
+
+CHECK: (Row 1657) Duplicate name 'Bailey Flanigan' found. Also appears on row(s): 1656
+
+CHECK: (Row 1711) Duplicate name 'Kaiming He' found. Also appears on row(s): 1712
+
+CHECK: (Row 1712) Duplicate name 'Kaiming He' found. Also appears on row(s): 1711
+
+CHECK: (Row 1775) Duplicate name 'Song Han' found. Also appears on row(s): 4405
+
+CHECK: (Row 1818) Duplicate name 'Humphrey Shi' found. Also appears on row(s): 1273
+
+CHECK: (Row 2018) Duplicate name 'Sam Westrick' found. Also appears on row(s): 2019
+
+CHECK: (Row 2019) Duplicate name 'Sam Westrick' found. Also appears on row(s): 2018
+
+CHECK: (Row 2034) Duplicate name 'delete' found. Also appears on row(s): 2520, 4186, 6541, 6542
+
+CHECK: (Row 2231) Duplicate name 'Doug Downey' found. Also appears on row(s): 2232
+
+CHECK: (Row 2232) Duplicate name 'Doug Downey' found. Also appears on row(s): 2231
+
+CHECK: (Row 2243) Duplicate name 'Hai Zhou' found. Also appears on row(s): 2244
+
+CHECK: (Row 2244) Duplicate name 'Hai Zhou' found. Also appears on row(s): 2243
+
+CHECK: (Row 2250) Duplicate name 'Isaac Grosof' found. Also appears on row(s): 2251
+
+CHECK: (Row 2251) Duplicate name 'Isaac Grosof' found. Also appears on row(s): 2250
+
+CHECK: (Row 2277) Duplicate name 'Matthew Easterday' found. Also appears on row(s): 2278
+
+CHECK: (Row 2278) Duplicate name 'Matthew Easterday' found. Also appears on row(s): 2277
+
+CHECK: (Row 2289) Duplicate name 'Nabil Alshurafa' found. Also appears on row(s): 2290
+
+CHECK: (Row 2290) Duplicate name 'Nabil Alshurafa' found. Also appears on row(s): 2289
+
+CHECK: (Row 2311) Duplicate name 'Steven Franconeri' found. Also appears on row(s): 2312
+
+CHECK: (Row 2312) Duplicate name 'Steven Franconeri' found. Also appears on row(s): 2311
+
+CHECK: (Row 2319) Duplicate name 'Xinyu Xing' found. Also appears on row(s): 2516
+
+CHECK: (Row 2320) Duplicate name 'Yan Chen' found. Also appears on row(s): 6604
+
+CHECK: (Row 2378) Duplicate name 'Zhiqiang Lin' found. Also appears on row(s): 5862
+
+CHECK: (Row 2392) Duplicate name 'Daniel P. Friedman' found. Also appears on row(s): 1469
+
+CHECK: (Row 2412) Duplicate name 'Kyle C. Hale' found. Also appears on row(s): 1439
+
+CHECK: (Row 2444) Duplicate name 'Yeongjin Jang' found. Also appears on row(s): 2445
+
+CHECK: (Row 2445) Duplicate name 'Yeongjin Jang' found. Also appears on row(s): 2444
+
+CHECK: (Row 2446) Duplicate name 'Yue Zhang' found. Also appears on row(s): 985
+
+CHECK: (Row 2448) Duplicate name 'Abhinav Verma' found. Also appears on row(s): 2449
+
+CHECK: (Row 2449) Duplicate name 'Abhinav Verma' found. Also appears on row(s): 2448
+
+CHECK: (Row 2473) Duplicate name 'Jing Yang' found. Also appears on row(s): 5280
+
+CHECK: (Row 2513) Duplicate name 'Xiang Zhang' found. Also appears on row(s): 5297
+
+CHECK: (Row 2516) Duplicate name 'Xinyu Xing' found. Also appears on row(s): 2319
+
+CHECK: (Row 2520) Duplicate name 'delete' found. Also appears on row(s): 2034, 4186, 6541, 6542
+
+CHECK: (Row 2523) Duplicate name 'Adji Bousso Dieng' found. Also appears on row(s): 2524
+
+CHECK: (Row 2524) Duplicate name 'Adji Bousso Dieng' found. Also appears on row(s): 2523
+
+CHECK: (Row 2525) Duplicate name 'Alan Kaplan' found. Also appears on row(s): 2526
+
+CHECK: (Row 2526) Duplicate name 'Alan Kaplan' found. Also appears on row(s): 2525
+
+CHECK: (Row 2532) Duplicate name 'Andrés Monroy-Hernández' found. Also appears on row(s): 2533, 2534
+
+CHECK: (Row 2533) Duplicate name 'Andrés Monroy-Hernández' found. Also appears on row(s): 2532, 2534
+
+CHECK: (Row 2534) Duplicate name 'Andrés Monroy-Hernández' found. Also appears on row(s): 2532, 2533
+
+CHECK: (Row 2593) Duplicate name 'Ruth Fong' found. Also appears on row(s): 2594
+
+CHECK: (Row 2594) Duplicate name 'Ruth Fong' found. Also appears on row(s): 2593
+
+CHECK: (Row 2595) Duplicate name 'Ryan P. Adams' found. Also appears on row(s): 1413
+
+CHECK: (Row 2613) Duplicate name 'Aravind Machiry' found. Also appears on row(s): 2614
+
+CHECK: (Row 2614) Duplicate name 'Aravind Machiry' found. Also appears on row(s): 2613
+
+CHECK: (Row 2641) Duplicate name 'Jean Honorio' found. Also appears on row(s): 2642, 2643
+
+CHECK: (Row 2642) Duplicate name 'Jean Honorio' found. Also appears on row(s): 2641, 2643
+
+CHECK: (Row 2643) Duplicate name 'Jean Honorio' found. Also appears on row(s): 2641, 2642
+
+CHECK: (Row 2646) Duplicate name 'Jin Tian' found. Also appears on row(s): 1547, 2647
+
+CHECK: (Row 2647) Duplicate name 'Jin Tian' found. Also appears on row(s): 1547, 2646
+
+CHECK: (Row 2697) Duplicate name 'Zhiyuan Li' found. Also appears on row(s): 3310
+
+CHECK: (Row 2707) Duplicate name 'Jun Li' found. Also appears on row(s): 5353
+
+CHECK: (Row 2732) Duplicate name 'Heng Ji' found. Also appears on row(s): 4648
+
+CHECK: (Row 2733) Duplicate name 'Jeff Trinkle' found. Also appears on row(s): 1634
+
+CHECK: (Row 2751) Duplicate name 'Ziniu Hu' found. Also appears on row(s): 2752
+
+CHECK: (Row 2752) Duplicate name 'Ziniu Hu' found. Also appears on row(s): 2751
+
+CHECK: (Row 2806) Duplicate name 'Kristen Shinohara' found. Also appears on row(s): 5518
+
+CHECK: (Row 2825) Duplicate name 'Chirag Shah' found. Also appears on row(s): 6183
+
+CHECK: (Row 2837) Duplicate name 'Hao Wang' found. Also appears on row(s): 3083
+
+CHECK: (Row 2918) Duplicate name 'Angel X. Chang' found. Also appears on row(s): 2919
+
+CHECK: (Row 2919) Duplicate name 'Angel X. Chang' found. Also appears on row(s): 2918
+
+CHECK: (Row 2934) Duplicate name 'Jianliang Wu' found. Also appears on row(s): 38
+
+CHECK: (Row 2944) Duplicate name 'Lyn Bartram' found. Also appears on row(s): 2945
+
+CHECK: (Row 2945) Duplicate name 'Lyn Bartram' found. Also appears on row(s): 2944
+
+CHECK: (Row 3074) Duplicate name '[delete-duplicate]' found. Also appears on row(s): 1372, 4605, 4742, 6392
+
+CHECK: (Row 3083) Duplicate name 'Hao Wang' found. Also appears on row(s): 2837
+
+CHECK: (Row 3163) Duplicate name 'Yifan Sun' found. Also appears on row(s): 712
+
+CHECK: (Row 3197) Duplicate name 'Richard Beigel' found. Also appears on row(s): 3198
+
+CHECK: (Row 3198) Duplicate name 'Richard Beigel' found. Also appears on row(s): 3197
+
+CHECK: (Row 3212) Duplicate name 'Alan Kuhnle' found. Also appears on row(s): 1062
+
+CHECK: (Row 3243) Duplicate name 'Jeff Huang' found. Also appears on row(s): 36
+
+CHECK: (Row 3266) Duplicate name 'Riccardo Bettati' found. Also appears on row(s): 3267
+
+CHECK: (Row 3267) Duplicate name 'Riccardo Bettati' found. Also appears on row(s): 3266
+
+CHECK: (Row 3278) Duplicate name 'Theodora Chaspari' found. Also appears on row(s): 4379
+
+CHECK: (Row 3282) Duplicate name 'Timothy A. Davis' found. Also appears on row(s): 679
+
+CHECK: (Row 3310) Duplicate name 'Zhiyuan Li' found. Also appears on row(s): 2697
+
+CHECK: (Row 3355) Duplicate name 'Hongxin Hu' found. Also appears on row(s): 3356
+
+CHECK: (Row 3356) Duplicate name 'Hongxin Hu' found. Also appears on row(s): 3355
+
+CHECK: (Row 3448) Duplicate name 'Huanrui Yang' found. Also appears on row(s): 3449
+
+CHECK: (Row 3449) Duplicate name 'Huanrui Yang' found. Also appears on row(s): 3448
+
+CHECK: (Row 3458) Duplicate name 'Kwang-Sung Jun' found. Also appears on row(s): 3459
+
+CHECK: (Row 3459) Duplicate name 'Kwang-Sung Jun' found. Also appears on row(s): 3458
+
+CHECK: (Row 3632) Duplicate name 'Brian A. Barsky' found. Also appears on row(s): 3633
+
+CHECK: (Row 3633) Duplicate name 'Brian A. Barsky' found. Also appears on row(s): 3632
+
+CHECK: (Row 3737) Duplicate name 'Jiawei Zhang' found. Also appears on row(s): 1070
+
+CHECK: (Row 3770) Duplicate name 'Alex Berg' found. Also appears on row(s): 5218
+
+CHECK: (Row 3802) Duplicate name 'Iftekhar Ahmed' found. Also appears on row(s): 5924
+
+CHECK: (Row 3857) Duplicate name 'Baharan Mirzasoleiman' found. Also appears on row(s): 3858
+
+CHECK: (Row 3858) Duplicate name 'Baharan Mirzasoleiman' found. Also appears on row(s): 3857
+
+CHECK: (Row 3862) Duplicate name 'Chenfanfu Jiang' found. Also appears on row(s): 5375
+
+CHECK: (Row 3892) Duplicate name 'Nanyun Peng' found. Also appears on row(s): 3893
+
+CHECK: (Row 3893) Duplicate name 'Nanyun Peng' found. Also appears on row(s): 3892
+
+CHECK: (Row 3913) Duplicate name 'Yang Zhang' found. Also appears on row(s): 3914
+
+CHECK: (Row 3914) Duplicate name 'Yang Zhang' found. Also appears on row(s): 3913
+
+CHECK: (Row 3917) Duplicate name 'Yuan Tian' found. Also appears on row(s): 6158
+
+CHECK: (Row 4007) Duplicate name 'Hao Su' found. Also appears on row(s): 4008, 4009
+
+CHECK: (Row 4008) Duplicate name 'Hao Su' found. Also appears on row(s): 4007, 4009
+
+CHECK: (Row 4009) Duplicate name 'Hao Su' found. Also appears on row(s): 4007, 4008
+
+CHECK: (Row 4010) Duplicate name 'Hao Zhang' found. Also appears on row(s): 4946
+
+CHECK: (Row 4027) Duplicate name 'Michael Coblenz' found. Also appears on row(s): 4028
+
+CHECK: (Row 4028) Duplicate name 'Michael Coblenz' found. Also appears on row(s): 4027
+
+CHECK: (Row 4038) Duplicate name 'Pengtao Xie' found. Also appears on row(s): 4039
+
+CHECK: (Row 4039) Duplicate name 'Pengtao Xie' found. Also appears on row(s): 4038
+
+CHECK: (Row 4046) Duplicate name 'Ranjit Jhala' found. Also appears on row(s): 4047
+
+CHECK: (Row 4047) Duplicate name 'Ranjit Jhala' found. Also appears on row(s): 4046
+
+CHECK: (Row 4182) Duplicate name 'Yang Liu' found. Also appears on row(s): 598, 5857
+
+CHECK: (Row 4186) Duplicate name 'delete' found. Also appears on row(s): 2034, 2520, 6541, 6542
+
+CHECK: (Row 4198) Duplicate name 'Fei Liu' found. Also appears on row(s): 1046
+
+CHECK: (Row 4220) Duplicate name 'Qian Lou' found. Also appears on row(s): 4221
+
+CHECK: (Row 4221) Duplicate name 'Qian Lou' found. Also appears on row(s): 4220
+
+CHECK: (Row 4245) Duplicate name 'Bo Li' found. Also appears on row(s): 4616
+
+CHECK: (Row 4289) Duplicate name 'Yuxin Chen' found. Also appears on row(s): 221
+
+CHECK: (Row 4326) Duplicate name 'James H. Martin' found. Also appears on row(s): 4327
+
+CHECK: (Row 4327) Duplicate name 'James H. Martin' found. Also appears on row(s): 4326
+
+CHECK: (Row 4334) Duplicate name 'Katharina Kann' found. Also appears on row(s): 4335
+
+CHECK: (Row 4335) Duplicate name 'Katharina Kann' found. Also appears on row(s): 4334
+
+CHECK: (Row 4359) Duplicate name 'R. Benjamin Shapiro' found. Also appears on row(s): 6240
+
+CHECK: (Row 4369) Duplicate name 'Shaun K. Kane' found. Also appears on row(s): 4370
+
+CHECK: (Row 4370) Duplicate name 'Shaun K. Kane' found. Also appears on row(s): 4369
+
+CHECK: (Row 4379) Duplicate name 'Theodora Chaspari' found. Also appears on row(s): 3278
+
+CHECK: (Row 4405) Duplicate name 'Song Han' found. Also appears on row(s): 1775
+
+CHECK: (Row 4484) Duplicate name 'Sara Rampazzi' found. Also appears on row(s): 4485
+
+CHECK: (Row 4485) Duplicate name 'Sara Rampazzi' found. Also appears on row(s): 4484
+
+CHECK: (Row 4503) Duplicate name 'Amin Alipour' found. Also appears on row(s): 4504
+
+CHECK: (Row 4504) Duplicate name 'Amin Alipour' found. Also appears on row(s): 4503
+
+CHECK: (Row 4513) Duplicate name 'Feng Yan' found. Also appears on row(s): 5191
+
+CHECK: (Row 4602) Duplicate name 'Yan Yan' found. Also appears on row(s): 6659
+
+CHECK: (Row 4605) Duplicate name '[delete-duplicate]' found. Also appears on row(s): 1372, 3074, 4742, 6392
+
+CHECK: (Row 4616) Duplicate name 'Bo Li' found. Also appears on row(s): 4245
+
+CHECK: (Row 4636) Duplicate name 'Eshwar Chandrasekharan' found. Also appears on row(s): 4637
+
+CHECK: (Row 4637) Duplicate name 'Eshwar Chandrasekharan' found. Also appears on row(s): 4636
+
+CHECK: (Row 4648) Duplicate name 'Heng Ji' found. Also appears on row(s): 2732
+
+CHECK: (Row 4653) Duplicate name 'Jian Huang' found. Also appears on row(s): 5667
+
+CHECK: (Row 4658) Duplicate name 'Jingrui He' found. Also appears on row(s): 41
+
+CHECK: (Row 4720) Duplicate name 'Sibin Mohan' found. Also appears on row(s): 1185
+
+CHECK: (Row 4742) Duplicate name '[delete-duplicate]' found. Also appears on row(s): 1372, 3074, 4605, 6392
+
+CHECK: (Row 4830) Duplicate name 'Kaiqing Zhang' found. Also appears on row(s): 4831
+
+CHECK: (Row 4831) Duplicate name 'Kaiqing Zhang' found. Also appears on row(s): 4830
+
+CHECK: (Row 4843) Duplicate name 'Milijana Surbatovich' found. Also appears on row(s): 4844
+
+CHECK: (Row 4844) Duplicate name 'Milijana Surbatovich' found. Also appears on row(s): 4843
+
+CHECK: (Row 4944) Duplicate name 'Hamed Zamani' found. Also appears on row(s): 4945
+
+CHECK: (Row 4945) Duplicate name 'Hamed Zamani' found. Also appears on row(s): 4944
+
+CHECK: (Row 4946) Duplicate name 'Hao Zhang' found. Also appears on row(s): 4010
+
+CHECK: (Row 4959) Duplicate name 'Laure Thompson' found. Also appears on row(s): 4960
+
+CHECK: (Row 4960) Duplicate name 'Laure Thompson' found. Also appears on row(s): 4959
+
+CHECK: (Row 5039) Duplicate name 'Justin Johnson' found. Also appears on row(s): 5040
+
+CHECK: (Row 5040) Duplicate name 'Justin Johnson' found. Also appears on row(s): 5039
+
+CHECK: (Row 5048) Duplicate name 'Lin Ma' found. Also appears on row(s): 5049
+
+CHECK: (Row 5049) Duplicate name 'Lin Ma' found. Also appears on row(s): 5048
+
+CHECK: (Row 5188) Duplicate name 'Engin Arslan' found. Also appears on row(s): 5189, 5190, 5703
+
+CHECK: (Row 5189) Duplicate name 'Engin Arslan' found. Also appears on row(s): 5188, 5190, 5703
+
+CHECK: (Row 5190) Duplicate name 'Engin Arslan' found. Also appears on row(s): 5188, 5189, 5703
+
+CHECK: (Row 5191) Duplicate name 'Feng Yan' found. Also appears on row(s): 4513
+
+CHECK: (Row 5218) Duplicate name 'Alex Berg' found. Also appears on row(s): 3770
+
+CHECK: (Row 5228) Duplicate name 'David Stotts' found. Also appears on row(s): 5229
+
+CHECK: (Row 5229) Duplicate name 'David Stotts' found. Also appears on row(s): 5228
+
+CHECK: (Row 5263) Duplicate name 'Shashank Srivastava' found. Also appears on row(s): 5264
+
+CHECK: (Row 5264) Duplicate name 'Shashank Srivastava' found. Also appears on row(s): 5263
+
+CHECK: (Row 5280) Duplicate name 'Jing Yang' found. Also appears on row(s): 2473
+
+CHECK: (Row 5297) Duplicate name 'Xiang Zhang' found. Also appears on row(s): 2513
+
+CHECK: (Row 5300) Duplicate name 'Zbigniew W. Ras' found. Also appears on row(s): 5301
+
+CHECK: (Row 5301) Duplicate name 'Zbigniew W. Ras' found. Also appears on row(s): 5300
+
+CHECK: (Row 5353) Duplicate name 'Jun Li' found. Also appears on row(s): 2707
+
+CHECK: (Row 5371) Duplicate name 'Bhagirath Narahari' found. Also appears on row(s): 1170
+
+CHECK: (Row 5375) Duplicate name 'Chenfanfu Jiang' found. Also appears on row(s): 3862
+
+CHECK: (Row 5404) Duplicate name 'Mark Yatskar' found. Also appears on row(s): 5405
+
+CHECK: (Row 5405) Duplicate name 'Mark Yatskar' found. Also appears on row(s): 5404
+
+CHECK: (Row 5467) Duplicate name 'Wei Gao' found. Also appears on row(s): 5691
+
+CHECK: (Row 5506) Duplicate name 'Hangfeng He' found. Also appears on row(s): 5507
+
+CHECK: (Row 5507) Duplicate name 'Hangfeng He' found. Also appears on row(s): 5506
+
+CHECK: (Row 5518) Duplicate name 'Kristen Shinohara' found. Also appears on row(s): 2806
+
+CHECK: (Row 5524) Duplicate name 'Mujdat Cetin' found. Also appears on row(s): 5525
+
+CHECK: (Row 5525) Duplicate name 'Mujdat Cetin' found. Also appears on row(s): 5524
+
+CHECK: (Row 5553) Duplicate name 'Siram Chellappan' found. Also appears on row(s): 5554
+
+CHECK: (Row 5554) Duplicate name 'Siram Chellappan' found. Also appears on row(s): 5553
+
+CHECK: (Row 5555) Duplicate name 'Tempestt Neal' found. Also appears on row(s): 5556
+
+CHECK: (Row 5556) Duplicate name 'Tempestt Neal' found. Also appears on row(s): 5555
+
+CHECK: (Row 5626) Duplicate name 'Sven Koenig' found. Also appears on row(s): 5627
+
+CHECK: (Row 5627) Duplicate name 'Sven Koenig' found. Also appears on row(s): 5626
+
+CHECK: (Row 5667) Duplicate name 'Jian Huang' found. Also appears on row(s): 4653
+
+CHECK: (Row 5691) Duplicate name 'Wei Gao' found. Also appears on row(s): 5467
+
+CHECK: (Row 5703) Duplicate name 'Engin Arslan' found. Also appears on row(s): 5188, 5189, 5190
+
+CHECK: (Row 5737) Duplicate name 'Daehyeok Kim' found. Also appears on row(s): 5738
+
+CHECK: (Row 5738) Duplicate name 'Daehyeok Kim' found. Also appears on row(s): 5737
+
+CHECK: (Row 5857) Duplicate name 'Yang Liu' found. Also appears on row(s): 598, 4182
+
+CHECK: (Row 5862) Duplicate name 'Zhiqiang Lin' found. Also appears on row(s): 2378
+
+CHECK: (Row 5880) Duplicate name 'Aviad Levis' found. Also appears on row(s): 5881
+
+CHECK: (Row 5881) Duplicate name 'Aviad Levis' found. Also appears on row(s): 5880
+
+CHECK: (Row 5924) Duplicate name 'Iftekhar Ahmed' found. Also appears on row(s): 3802
+
+CHECK: (Row 5956) Duplicate name 'Niv Dayan' found. Also appears on row(s): 5957
+
+CHECK: (Row 5957) Duplicate name 'Niv Dayan' found. Also appears on row(s): 5956
+
+CHECK: (Row 5972) Duplicate name 'Shion Guha' found. Also appears on row(s): 5973
+
+CHECK: (Row 5973) Duplicate name 'Shion Guha' found. Also appears on row(s): 5972
+
+CHECK: (Row 5991) Duplicate name 'Yang Xu' found. Also appears on row(s): 1451
+
+CHECK: (Row 6000) Duplicate name 'Mauricio Papa' found. Also appears on row(s): 6001
+
+CHECK: (Row 6001) Duplicate name 'Mauricio Papa' found. Also appears on row(s): 6000
+
+CHECK: (Row 6040) Duplicate name 'Jeff M. Phillips' found. Also appears on row(s): 6041
+
+CHECK: (Row 6041) Duplicate name 'Jeff M. Phillips' found. Also appears on row(s): 6040
+
+CHECK: (Row 6091) Duplicate name 'Adwait Jog' found. Also appears on row(s): 685, 6092
+
+CHECK: (Row 6092) Duplicate name 'Adwait Jog' found. Also appears on row(s): 685, 6091
+
+CHECK: (Row 6158) Duplicate name 'Yuan Tian' found. Also appears on row(s): 3917
+
+CHECK: (Row 6166) Duplicate name 'Amy J. Ko' found. Also appears on row(s): 6167
+
+CHECK: (Row 6167) Duplicate name 'Amy J. Ko' found. Also appears on row(s): 6166
+
+CHECK: (Row 6183) Duplicate name 'Chirag Shah' found. Also appears on row(s): 2825
+
+CHECK: (Row 6236) Duplicate name 'Pang Wei Koh' found. Also appears on row(s): 6237
+
+CHECK: (Row 6237) Duplicate name 'Pang Wei Koh' found. Also appears on row(s): 6236
+
+CHECK: (Row 6240) Duplicate name 'R. Benjamin Shapiro' found. Also appears on row(s): 4359
+
+CHECK: (Row 6263) Duplicate name 'Tanushree Mitra' found. Also appears on row(s): 6264
+
+CHECK: (Row 6264) Duplicate name 'Tanushree Mitra' found. Also appears on row(s): 6263
+
+CHECK: (Row 6288) Duplicate name 'Chengnian Sun' found. Also appears on row(s): 6289
+
+CHECK: (Row 6289) Duplicate name 'Chengnian Sun' found. Also appears on row(s): 6288
+
+CHECK: (Row 6345) Duplicate name 'Ming Li' found. Also appears on row(s): 1410
+
+CHECK: (Row 6392) Duplicate name '[delete-duplicate]' found. Also appears on row(s): 1372, 3074, 4605, 4742
+
+CHECK: (Row 6468) Duplicate name 'Xiaojin (Jerry) Zhu' found. Also appears on row(s): 6469
+
+CHECK: (Row 6469) Duplicate name 'Xiaojin (Jerry) Zhu' found. Also appears on row(s): 6468
+
+CHECK: (Row 6541) Duplicate name 'delete' found. Also appears on row(s): 2034, 2520, 4186, 6542
+
+CHECK: (Row 6542) Duplicate name 'delete' found. Also appears on row(s): 2034, 2520, 4186, 6541
+
+CHECK: (Row 6588) Duplicate name 'Na Meng' found. Also appears on row(s): 6589
+
+CHECK: (Row 6589) Duplicate name 'Na Meng' found. Also appears on row(s): 6588
+
+CHECK: (Row 6604) Duplicate name 'Yan Chen' found. Also appears on row(s): 2320
+
+CHECK: (Row 6613) Duplicate name 'Ananth Kalyanaraman' found. Also appears on row(s): 6614
+
+CHECK: (Row 6614) Duplicate name 'Ananth Kalyanaraman' found. Also appears on row(s): 6613
+
+CHECK: (Row 6659) Duplicate name 'Yan Yan' found. Also appears on row(s): 4602
+
+CHECK: (Row 6675) Duplicate name 'Jiaxin Huang' found. Also appears on row(s): 6676
+
+CHECK: (Row 6676) Duplicate name 'Jiaxin Huang' found. Also appears on row(s): 6675
+
+CHECK: (Row 6709) Duplicate name 'Ali Yousefi' found. Also appears on row(s): 6710
+
+CHECK: (Row 6710) Duplicate name 'Ali Yousefi' found. Also appears on row(s): 6709
+
+CHECK: (Row 6745) Duplicate name 'Robert Walls' found. Also appears on row(s): 209
+
+CHECK: (Row 6751) Duplicate name 'Yanhua Li' found. Also appears on row(s): 6752
+
+CHECK: (Row 6752) Duplicate name 'Yanhua Li' found. Also appears on row(s): 6751
+
+CHECK: (Row 6778) Duplicate name 'Linghao Song' found. Also appears on row(s): 6779
+
+CHECK: (Row 6779) Duplicate name 'Linghao Song' found. Also appears on row(s): 6778
+
+CHECK: (Row 6804) Duplicate name 'e' found. Also appears on row(s): 6805, 6806
+
+CHECK: (Row 6805) Duplicate name 'e' found. Also appears on row(s): 6804, 6806
+
+CHECK: (Row 6806) Duplicate name 'e' found. Also appears on row(s): 6804, 6805
+
+
+--- Invalid Join Years ---
+
+CHECK: (Row 6804) Invalid Join Year 'e'. Expected 4-digit year between 1900 and 2026.
+
+CHECK: (Row 6805) Invalid Join Year 'e'. Expected 4-digit year between 1900 and 2026.
+
+CHECK: (Row 6806) Invalid Join Year 'e'. Expected 4-digit year between 1900 and 2026.
+
+
+--- Suspiciously Short Names ---
+
+CHECK: (Row 166) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 242) Name 'kk' is suspiciously short. Please check.
+
+CHECK: (Row 1059) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 1798) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 3477) Name 'aa' is suspiciously short. Please check.
+
+CHECK: (Row 5302) Name 'dd' is suspiciously short. Please check.
+
+CHECK: (Row 6084) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 6085) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 6087) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 6088) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 6089) Name '' is suspiciously short. Please check.
+
+CHECK: (Row 6803) Name 'a' is suspiciously short. Please check.
+
+CHECK: (Row 6804) Name 'e' is suspiciously short. Please check.
+
+CHECK: (Row 6805) Name 'e' is suspiciously short. Please check.
+
+CHECK: (Row 6806) Name 'e' is suspiciously short. Please check.
+
+
+--- Unrecognized Institution Values ---
+
+CHECK: Unknown Name (Row 1059) column 'university' has unrecognized value 'Erdem Biyik'. (Best match 'Emory University' score 0.66 too low)
+
+CHECK: Ibrahim Numanagic (Row 1427) column 'university' has unrecognized value 'Ibrahim Numanagic'. (Best match 'Thammasat University' score 0.60 too low)
+
+CHECK: Golnoosh Farnadi (Row 1815) column 'doctorate' has unrecognized value 'KU Leuven and Ghent University'. (Best match 'Kent State University' score 0.75 too low)
+
+CHECK: Chenhan Xu (Row 2044) column 'bachelors' has unrecognized value 'nanjinaNanjing University of Posts and Telecommunications'. (Best match 'Nanjing University of Posts and Telecommunications' score 0.82 too low)
+
+CHECK: Michael J. Jacobson Jr. (Row 3584) column 'doctorate' has unrecognized value 'Merchant LogoTechnische Universität Darmstadt'. (Best match 'Technische Universität Darmstadt' score 0.78 too low)
+
+CHECK: Eric Jonas (Row 4248) column 'bachelors' has unrecognized value 'Mass'. (Best match 'Massachusetts Institute of Technology' score 0.82 too low)
+
+CHECK: Fan Yang (Row 6607) column 'doctorate' has unrecognized value 'U'. (Best match 'Ignored (Too Short)' score 0.00 too low)
+
+CHECK: e (Row 6804) column 'university' has unrecognized value 'e'. (Best match 'Ignored (Too Short)' score 0.00 too low)
+
+CHECK: e (Row 6805) column 'university' has unrecognized value 'e'. (Best match 'Ignored (Too Short)' score 0.00 too low)
+
+CHECK: e (Row 6806) column 'university' has unrecognized value 'e'. (Best match 'Ignored (Too Short)' score 0.00 too low)
+
+

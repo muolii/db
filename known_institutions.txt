@@ -1,0 +1,1207 @@
+Massachusetts Institute of Technology
+Carnegie Mellon University
+University of California, Berkeley
+Stanford University
+University of Illinois at Urbana-Champaign
+Cornell University
+Georgia Institute of Technology
+University of Toronto
+University of Washington
+Princeton University
+Harvard University
+University of Michigan
+University of Texas at Austin
+Purdue University
+University of Maryland
+University of California, Los Angeles
+University of California, San Diego
+University of Pennsylvania
+University of Waterloo
+University of Wisconsin-Madison
+Tsinghua University
+Columbia University
+Northwestern University
+Brown University
+University of Massachusetts Amherst
+University of Southern California
+Yale University
+New York University
+Pennsylvania State University
+University of Minnesota
+Rutgers University
+University of Virginia
+University of California, Irvine
+California Institute of Technology
+Arizona State University
+University of British Columbia
+University of Colorado Boulder
+Ohio State University
+Duke University
+Rice University
+North Carolina State University
+Northeastern University
+University of Utah
+Texas A&M University
+Stony Brook University
+University of North Carolina at Chapel Hill
+Simon Fraser University
+Virginia Tech
+Indiana University Bloomington
+Johns Hopkins University
+University of California, Santa Barbara
+University of Chicago
+University of Rochester
+University of Florida
+University of Illinois at Chicago
+University of Alberta
+Peking University
+Oregon State University
+McGill University
+Indian Institute of Technology Kanpur
+Washington University in St. Louis
+George Mason University
+University of Science and Technology of China
+University of California, Santa Cruz
+University of California, Davis
+Indian Institute of Technology Madras
+Shanghai Jiao Tong University
+Boston University
+Rensselaer Polytechnic Institute
+Iowa State University
+University of California, Riverside
+University of Central Florida
+Washington State University
+Michigan State University
+University of Arizona
+University of Pittsburgh
+Zhejiang University
+Clemson University
+University of Notre Dame
+University of Tennessee
+Dartmouth College
+Vanderbilt University
+Indian Institute of Technology Bombay
+University of Calgary
+University at Buffalo
+College of William & Mary
+University of Maryland, Baltimore County
+National Technical University of Athens
+Sharif University of Technology
+Tufts University
+University of Cambridge
+ETH Zurich
+Indian Institute of Technology Delhi
+Worcester Polytechnic Institute
+Binghamton University
+University of Delaware
+National Taiwan University
+Hebrew University of Jerusalem
+Florida State University
+Fudan University
+Indian Institute of Technology Kharagpur
+University of Iowa
+Technion - Israel Institute of Technology
+Syracuse University
+University of North Carolina at Charlotte
+Tel Aviv University
+University of Nebraska-Lincoln
+Birla Institute of Technology and Science
+Université de Montréal
+University of Houston
+University of Connecticut
+Brandeis University
+Illinois Institute of Technology
+Case Western Reserve University
+Queen's University
+University of Texas at Arlington
+Nanjing University
+George Washington University
+University of Rhode Island
+École polytechnique fédérale de Lausanne
+Beihang University
+University of South Florida
+Stevens Institute of Technology
+Wayne State University
+University of Kansas
+Colorado State University
+Seoul National University
+Huazhong University of Science and Technology
+Bangladesh University of Engineering and Technology
+University of New Mexico
+National University of Singapore
+Naval Postgraduate School
+Temple University
+University of Oregon
+Georgetown University
+Drexel University
+University of Tulsa
+Emory University
+Jadavpur University
+Xi'an Jiaotong University
+Lehigh University
+University of Madras
+University of Mumbai
+University of Arkansas
+KAIST
+Hong Kong University of Science and Technology
+Bilkent University
+Middle East Technical University
+University of Oxford
+Alexandria University
+State University of New York
+Wuhan University
+University of Nevada, Reno
+Boston College
+New Mexico State University
+Toyota Technological Institute at Chicago
+Santa Clara University
+Politehnica University of Bucharest
+University of Patras
+University of Edinburgh
+Weizmann Institute of Science
+Karlsruhe Institute of Technology
+Technical University of Munich
+University of Crete
+Rochester Institute of Technology
+University of Tehran
+Aarhus University
+Aalborg University
+Kendriya Vidyalaya Indian Institute of Science, Bangalore
+Harbin Institute of Technology
+The Chinese University of Hong Kong
+Moscow State University
+Sapienza University of Rome
+University of Bucharest
+Beijing University of Posts and Telecommunications
+University of Victoria
+Swarthmore College
+Technische Universität Darmstadt
+Politecnico di Milano
+University of Manitoba
+Ben-Gurion University of the Negev
+Colorado School of Mines
+McMaster University
+University of Belgrade
+Williams College
+Beijing Institute of Technology
+Saarland University
+Boğaziçi University
+Shandong University
+Imperial College London
+Cairo University
+Aristotle University of Thessaloniki
+Australian National University
+Ain Shams University
+American University of Beirut
+Southern Methodist University
+Brigham Young University
+University of Delhi
+Wesleyan University
+Xidian University
+New Jersey Institute of Technology
+Katholieke Universiteit Leuven
+TU Wien
+TU Dortmund
+Technical University of Crete
+National and Kapodistrian University of Athens
+Southeast University
+University of Padua
+Augusta University
+University of Western Ontario
+Royal Institute of Technology
+University of Calcutta
+Kansas State University
+University of Kaiserslautern
+Technical University of Berlin
+Louisiana State University
+University College London
+Savitribai Phule Pune University
+Reed College
+University of Stuttgart
+Amirkabir University of Technology
+Anna University
+University of Electronic Science and Technology of China
+Eötvös Loránd University
+Bar-Ilan University
+University of Zagreb
+Nanyang Technological University
+University of Saskatchewan
+Moscow Institute of Physics and Technology
+Northwestern Polytechnical University
+Beijing Jiaotong University
+Jilin University
+Harvey Mudd College
+Heidelberg University
+Abilene Christian University
+Eindhoven University of Technology
+University of Warsaw
+University of New South Wales
+University of South Carolina
+Amherst College
+Aalto University School of Science
+Indian Institute of Technology (BHU) Varanasi
+Bucknell University
+Nanjing University of Posts and Telecommunications
+University of Ljubljana
+Bangalore University
+University of Louisiana at Lafayette
+Kyoto University
+University of Amsterdam
+University of Genoa
+South China University of Technology
+Tianjin University
+Ludwig Maximilian University of Munich
+École polytechnique
+Sichuan University
+Beijing Normal University
+Oberlin College
+Delft University of Technology
+City College of New York
+Tulane University
+University of Massachusetts
+University of Bonn
+Yonsei University
+University of Pisa
+National Autonomous University of Mexico
+Monterrey Institute of Technology and Higher Education
+Dalian University of Technology
+Warsaw University of Technology
+University of Paderborn
+University of Erlangen-Nuremberg
+City University of New York
+University of Regina
+University of Hong Kong
+National Chiao Tung University
+Middlebury College
+Portland State University
+Missouri University of Science and Technology
+The American University in Cairo
+Concordia University
+University of Sarajevo
+Renmin University of China
+University of Richmond
+Sun Yat-sen University
+University of Milan
+Indian Institute of Technology Roorkee
+University of Georgia
+University of Freiburg
+Clarkson University
+National Institute of Technology Karnataka
+College of Engineering, Guindy
+University of Ottawa
+Nankai University
+Cooper Union
+National Institute of Technology, Rourkela
+Federal University of Rio de Janeiro
+University of Hamburg
+University of Maine
+Polish Academy of Sciences
+National Institute of Technology Calicut
+Brooklyn College
+State University of New York at Albany
+University of Zurich
+Max Planck Society
+University of Queensland
+Budapest University of Technology and Economics
+Dalhousie University
+Technical University of Cluj-Napoca
+Tongji University
+Iran University of Science and Technology
+Indian Institute of Science
+Miami University
+National Institute of Technology, Tiruchirappalli
+National Cheng Kung University
+University of Leeds
+Indian Institute of Technology Guwahati
+Carleton College
+Université Laval
+American University
+Queens College
+Soongsil University
+Shahid Beheshti University
+Olin College of Engineering
+Aix-Marseille University
+University of Tokyo
+Florida International University
+University of the Witwatersrand
+University of Idaho
+University of Missouri
+Lahore University of Management Sciences
+Helsinki University of Technology
+École normale supérieure
+Wake Forest University
+University of Miami
+California Polytechnic State University
+Politehnica University of Timișoara
+University of Chile
+Nanjing University of Aeronautics and Astronautics
+Kyungpook National University
+Taras Shevchenko National University of Kyiv
+National Tsing Hua University
+Pohang University of Science and Technology
+East China Normal University
+Pontifical Catholic University of Rio de Janeiro
+Calvin University
+Hefei University of Technology
+Mississippi State University
+Michigan Technological University
+Andhra University
+Smith College
+University of Adelaide
+San Diego State University
+University of Dundee
+Maharaja Sayajirao University of Baroda
+Xiamen University
+Technical University of Madrid
+Howard University
+Polytechnique Montréal
+Monash University
+Texas Tech University
+University of Paris
+University of Bergen
+University of Vermont
+University of Naples Federico II
+University of Bristol
+Czech Technical University in Prague
+Chalmers University of Technology
+University of Ulm
+University of North Texas
+University of York
+University of Cincinnati
+University of Sussex
+University of Cologne
+Oklahoma State University
+University of Warwick
+University of Memphis
+Cornell College
+Grenoble Institute of Technology
+Polytechnic University of Catalonia
+University of Geneva
+University of Grenoble
+University of Zaragoza
+University of Paris VI: Pierre-and-Marie-Curie University
+Tecnológico de Monterrey
+University of Oklahoma
+Inria
+Chinese Academy of Sciences
+Hasso Plattner Institute
+Northeastern University (China)
+Carleton University
+University of St Andrews
+University of New Brunswick
+University of Newcastle
+University of Puget Sound
+Bowdoin College
+University of Alaska Fairbanks
+DePaul University
+École nationale supérieure d'informatique et de mathématiques appliquées de Grenoble
+California State University
+Federal University of Minas Gerais
+Elon University
+Colgate University
+Luther College
+Visvesvaraya National Institute of Technology, Nagpur
+Northern Illinois University
+Grinnell College
+University of Science and Technology Beijing
+University of Koblenz and Landau
+Hong Kong Polytechnic University
+Lafayette College
+Wuhan University of Technology
+Universidad Nacional de Colombia
+Shiraz University
+University of Lisbon
+University of Novi Sad
+University of Wyoming
+Korea University
+Babeș-Bolyai University
+Tennessee Technological University
+Gujarat University
+Kent State University
+Pace University
+University of Sydney
+Utah State University
+Utrecht University
+University of Hawaii
+University of Macedonia
+University of Applied Sciences Upper Austria
+Bowling Green State University
+Pomona College
+Sikkim Manipal Institute of Technology
+Ewha Womans University
+University of Jordan
+University of Ioannina
+Lanzhou University
+Osmania University
+Kuwait University
+Hope College
+Federal University of Rio Grande do Sul
+University of Canterbury
+Sungkyunkwan University
+Wheaton College
+University of Tübingen
+University of Bologna
+Saint Petersburg State University
+Riga Technical University
+University of Turin
+Goethe University Frankfurt
+University of London
+Auburn University
+Keio University
+University of Nice Sophia-Antipolis
+University of Southern Denmark
+University of Massachusetts Dartmouth
+Brunel University
+Escuela Superior Politecnica del Litoral
+University of Bordeaux
+University of Texas at El Paso
+Poznań University of Technology
+Instituto Superior Técnico
+University of Namur
+University of Genova
+University of Technology Malaysia
+Lund University
+University of Mannheim
+Technical University of Denmark
+Southern Illinois University
+Norwegian Institute of Technology
+University of Muenster
+Gdańsk University of Technology
+Wroclaw University of Science and Technology
+Leiden University
+University of São Paulo
+Rowan University
+University College Dublin
+Flinders University
+University of Jena
+University of Magdeburg
+University of Colombo
+Częstochowa University of Technology
+Pratt Institute
+China Agricultural University
+Tunis University
+University of São Paulo Escola Politecnica
+University of Padova
+Birla Institute of Technology & Science
+National University of Defense Technology
+University of Iceland
+California State University, Sacramento
+Loyola College
+Valdosta State University
+University of East Anglia
+University of Science Vietnam
+Korea Aerospace University
+Changsha University of Science and Technology
+Coimbatore Institute of Technology
+Athens University of Economics and Business
+Institute of Classical Archaeology
+Humboldt University of Berlin
+Saint Petersburg State Polytechnical University
+IIIT Hyderabad
+University of Pune
+West Virginia Wesleyan College
+Escuela Superior Latinoamericana de Informática
+Jacobs University Bremen
+Tyumen Industrial University
+Brandon University
+Federal University of Pernambuco
+Lincoln University
+Bloomsburg University of Pennsylvania
+American Friends of the Open University of Israel
+Belarusian State University
+University of Moratuwa
+Hangzhou Dianzi University
+Universidad de Lima
+Indian Statistical Institute
+Angelo State University
+Whitman College
+Maulana Azad National Institute of Technology, Bhopal
+Baden-Württemberg Cooperative State University
+Alexandru Ioan Cuza University
+Polytech Lille
+Seattle University
+Polytechnic University of Valencia
+Central South University
+Kalamazoo College
+Indian Institute of Engineering Science and Technology, Shibpur
+Earlham College
+Veermata Jijabai Technological Institute
+University of Ferrara
+Colorado College
+National University of Ireland
+University POLITEHNICA of Bucharest
+Messiah College
+University of Buenos Aires
+Macalester College
+Simón Bolívar University
+University of Western Australia
+University of Dayton
+University of Delhi - Hindu College
+Ranchi University
+Istanbul Technical University
+Delhi Technological University
+Ohio University
+Bogazici University
+Universidad de la República - Udelar
+Beijing University of Technology
+La Salle University
+University of Campinas
+Memorial University of Newfoundland
+University of Prince Edward Island
+Universidad Central de Venezuela
+University of Pretoria
+University of Bridgeport
+Lycee Descartes
+Trinity University
+University of Athens
+University of South Dakota
+Johannes Kepler University Linz
+Old Dominion University
+National Central University
+Thammasat University
+Lawrence University
+University of Detroit Mercy
+Universität Karlsruhe
+University of Redlands
+University of Cape Town
+California State University, Dominguez Hills
+University of the Andes
+Moscow State Institute of Electronics and Mathematics
+Technical University of Braunschweig
+Shenzhen University
+James Madison University
+National University of Patagonia San Juan Bosco
+Al Akhawayn University
+College of Charleston
+New College
+Allegheny College
+Technical University of Lisbon
+Western Michigan University
+Vassar College
+Isfahan University of Technology
+Hanoi University of Science and Technology
+University of the Philippines
+University of Debrecen
+Graz University of Technology
+University of Isfahan
+Centre College
+Morehouse College
+Institut Teknologi Bandung
+Banaras Hindu University
+Vistula University
+SRM Institute of Science and Technology
+Petroleum University of Technology
+Eastern Michigan University
+The Open University
+Evergreen State College
+National University of Sciences and Technology
+Texas State University
+IT University of Copenhagen
+Guangdong University of Technology
+Novosibirsk State University
+Universidade Federal do Ceará
+Bard College
+Youngstown State University
+University of Guelph
+Dhirubhai Ambani Institute of Information and Communication Technology
+University of Kentucky
+Waseda University
+Paris Diderot University
+University of Louisville
+Pontifical Catholic University of Chile
+Xi’an Jiaotong University
+Yeshiva University
+Gonzaga University
+King Abdullah University of Science and Technology
+Qatar Computing Research Institute
+California State Polytechnic University, Pomona
+Free University of Brussels
+Northern Arizona University
+University of California, Merced
+Steklov Institute of Mathematics
+Virginia Commonwealth University
+University of Florence
+University of Pavia
+University of Pavia (Italy)
+RWTH Aachen University
+Oxford University
+University of Minnesota-Twin Cities
+University of Chinese Academy of Sciences
+University of Oldenburg
+University of Tsukuba
+Florida Atlantic University
+Oakland University
+FernUniversität Hagen
+Russian Academy of Sciences
+Vrije Universiteit Amsterdam
+Oregon Graduate Center
+University of Colorado Denver
+University of Helsinki
+Trinity College Dublin
+University of Turku
+Freiberg University of Mining and Technology
+University of Paris-Sud
+University of Texas at San Antonio
+Institute of Mathematics of the PAS
+Chennai Mathematical Institute
+University of the Aegean
+University of Kiel
+University of Vienna
+FAU Erlangen-Nürnberg
+University of Trento
+University of Minnesota Morris
+State University of New York at Stony Brook
+University of Udine
+Sanford-Burnham Medical Research Institute
+Joseph Fourier University
+Tohoku University
+University of Birmingham
+Ural State University
+Oregon Health & Science University
+Università della Svizzera italiana
+University of Kent
+Jinan University
+University of Lancaster
+Watson School of Biological Sciences
+V.A. Trapeznikov Institute of Control Sciences
+KTH Royal Institute of Technology
+Queen's University Belfast
+Ensenada Center for Scientific Research and Higher Education
+Katholieke Universiteit Nijmegen
+École nationale supérieure de l'aéronautique et de l'espace
+University of Malta
+Lebanese University
+Hacettepe University
+University of Milan-Bicocca
+Andes University
+North Dakota State University
+University of Massachusetts Boston
+University of Szeged
+University of Manchester
+Federal University of Paraná
+University of Arkansas Fayetteville
+University of Bern
+University of Strasbourg
+Shanghai Institute of Biochemistry
+College of Engineering, Trivandrum
+Humboldt State University
+Eastern Washington University
+Tor Vergata University of Rome
+Newcastle University
+Sapientia University
+Hashemite University
+B.M.S. College of Engineering
+Pondicherry University
+Alfred University
+Tehran Polytechnic
+Chestnut Hill College
+Indian Institute of Technology, Delhi
+University of Technology of Compiègne
+Siena College
+National Institute of Technology, Warangal
+St. John’s College
+University of Bremen
+Pondicherry Engineering College
+University of West Florida
+Guru Gobind Singh Indraprastha University
+University of the West Indies
+Colby College
+Punjab Technical University
+Mary Washington College
+Technical University of Sofia
+Jawaharlal Nehru Technological University
+Abadan Institute of Technology
+RFT Fernmeldewerk Leipzig
+Randolph-Macon College
+University of Michigan-Dearborn
+University of Minnesota Duluth
+College of Engineering Guindy
+Instituto Tecnologico Autonomo de Mexico
+University of Leipzig
+Victoria University of Wellington
+Technical University of Kiev
+Chongqing University
+Dickinson College
+École nationale d'ingénieurs de Brest
+Appalachian State University
+King's College London
+Drexel University
+Truman State University
+University of Windsor
+Kyung Hee University
+Dharamsinh Desai University
+Heilongjiang University
+University of Haifa
+Houghton College
+State University of New York at Brockport
+Qingdao University of Technology
+Shahed University
+Universidade Federal de Minas Gerais
+Ruhr University Bochum
+Nanjing University of Science and Technology
+Nanjing University of Chemical Technology
+Ananda College
+Mines ParisTech
+Universidade Federal do Para
+University of St. Thomas
+University of Toulon
+Ohio Wesleyan University
+Slovak University of Technology in Bratislava
+Morehead State University
+National Chengchi University
+Sir Syed CASE Institute of Technology
+Durham University
+Barry University
+Leibniz University Hannover
+University of Alabama at Birmingham
+École nationale supérieure d'électricité et de mécanique
+Ukrainian Physics and Mathematics Lyceum of Kiev University
+École nationale supérieure d'informatique pour l'industrie et l'entreprise
+Paris Dauphine University
+Northwest Normal University
+United States Army Academy
+University of Malaya
+Universitas Gadjah Mada
+Pacific Northwest College of Art
+Damascus University
+Lanzhow University
+California State University, Long Beach
+Millersville University of Pennsylvania
+Qingdao University
+Tianjin University of Finance and Economics
+Institute for Beam Physics and Technology
+Shiv Nadar University
+Technical University of Dresden
+Télécom ParisTech
+Autonomous University of Baja California
+University Sts. Cyril and Methodius
+Western Washington University
+TU-Berlin
+FMV Isik University
+Dwarkadas J. Sanghvi College of Engineering
+Yanshan University
+Anna University, Chennai
+Moody Bible Institute
+Changsha Institute of Technology
+University of Seoul
+Mansoura University
+University of Nebraska Omaha
+Escuela Superior Politécnica del Litoral
+University of Dallas
+University of Hartford
+Gannon University
+Underwood International College
+New Orleans University
+TU Dresden
+Villanova University
+University of Maryland
+University of Hildesheim
+Ajou University
+The Lebanese University
+Leibniz University Hanover
+Háskóli Íslands
+REC Tiruchirapall
+National Taipei University of Technology
+Università di Catania
+International Hellenic University
+Universidad Nacional de La Plata
+West Bengal University of Technology
+Acadia University
+Coventry University
+Osmania University
+Hebei University of Technology
+Università di Roma La Sapienza
+The George Washington University
+Unidad Xochimilco
+China University of Geosciences
+China University of Mining and Technology
+Jagiellonian University
+The Academic College of Tel Aviv-Yaffo
+Kurukshetra University
+Shanghai University of Science and Technology
+Zhejiang Gongshang University
+Regis University
+Coe College
+Universidad Politécnica de Valencia
+Obafemi Awolowo University
+Virginia Polytechnic Institute & State University
+University of Northern Colorado
+Amrita University
+University of Missouri Columbia
+Tribhuvan University, Nepal
+Taylor University
+Indian Institute of Technology, Kharagpur
+lucknow
+Marquette University
+Tougaloo College
+Universidad Metropolitana
+Sankt-Peterburgskiy Politekhnicheskiy Universitet Petra Velikogo
+Aston University
+Knox College
+Monmouth College
+IIT-Varanasi (Benaras Hindu University)
+The University of the Arts
+Federal University of Paraná in Curitiba, Brazil
+International Institute of Information Technology, Hyderabad
+Polytechnic University of Bucharest
+Maharishi International University
+Ecole Alsacienne
+University of Mysore
+Guizhou University
+Odessa University
+Oil & Gas University of Ploiești
+Birla Institute of Technology and Science, Pilani
+Nebraska Wesleyan University
+École Centrale Paris
+Tunghai University
+La Roche College
+Erasmus University Rotterdam
+King Fahd University of Petroleum and Minerals
+Shahjalal University of Science and Technology
+Thiagarajar College of Engineering
+The Oxford College of Engineering, Bangalore
+University College Cork
+Alagappa Chettiar College of Engineering and Technology
+M. S. Ramaiah Institute of Technology
+Universidade Católica de Petrópolis
+The College of New Jersey
+Radcliffe College
+Universidade do Estado do Rio de Janeiro
+University of Puerto Rico-Rio Piedras
+University of Oviedo
+Supélec
+Parsons The New School for Design
+Hamilton College
+Western Kentucky University
+Hanover College
+Sookmyung Women's University
+Duquesne University
+Sambalpur University
+Northeast Normal University
+Scuola Normale Superiore
+Saint Petersburg State University of Information Technologies, Mechanics and Optics
+Instituto Tecnológico de Saltillo
+Winona State University
+Hong Kong Baptist University
+New University of Lisbon
+University of Otago
+Tianjin Normal University
+South China Agricultural University
+Beijing Information Technology Institute
+Radboud University Nijmegen
+University of Passau
+Universidad Iberoamericana
+National University of Mar del Plata
+Netaji Subhas Institute of Technology
+Beijing University
+China Medical University
+Mount Holyoke College
+University of New Orleans
+École nationale supérieure des mines de Nancy
+University of Wisconsin-Eau Claire
+ESIEE Amiens
+Hampshire College
+Loras College
+University of Peradeniya
+Harbin Engineering University
+University of Esfahan
+Ecole Nationale Supérieure d'Informatique
+Jawaharlal Nehru National College of Engineering
+Ege University
+Winthrop University
+Jordan University of Science and Technology
+University of Indianapolis
+Kingston University
+Ricardo Palma University
+Technical University of Cluj Napoca
+Hebei Normal University
+GD College, Damoh, MP, India
+USTHB Algiers
+Universidad Nacional Pedro Henríquez Ureña
+University of Melbourne
+Instituto Superior Técnico
+Universidad Blas Pascal
+International Institute of Information Technology, Bangalore
+Maharaja Agrasen Institute of Technology
+Quinnipiac University
+Kharazmi University
+Universidade Lusíada de Angola
+University of Costa Rica
+Carlos III University of Madrid
+Haverford College
+University of Santiago
+California State University, East Bay
+Johannes Gutenberg University
+Johannes Gutenberg University Mainz
+Universidad Simon Bolivar
+Scripps College
+Occidental College
+Christian Brothers University
+Hunan University
+Qufu Normal University
+Islamic Azad University Central Tehran Branch
+Universidad Nacional de Ingenieria Lima
+Guangxi University
+The Hashemite University
+École Centrale de Lille
+National University of Kharkiv
+Jiangnan University
+Indian Institute of Technology, Dhandbad
+City University of Hong Kong
+Union College
+Hofstra University
+Chengdu University of Science and Technology
+Xi’an Telecommunication Institute
+Middle Tennessee State University
+Henan University
+University of Karachi
+University of Bari
+Romanian-American University
+Emporia State University
+K.J.Somaiya College of Engineering
+Cyprus College
+Panjab University
+National Autonomous University of Nicaragua
+Democritus University of Thrace
+Autonomous University of Chihuahua
+Maulana Abul Kalam Azad University of Technology
+Huazhong University of Science & Technology
+Jaypee Institute of Information Technology
+Tel-Aviv University
+North Park University
+National Technical University of Athens
+College of Engineering, Pune
+Spelman College
+Veer Narmad South Gujarat University
+Saint Louis University
+Ferdowsi University of Mashhad
+University of Reading
+Embry-Riddle Aeronautical University
+Addis Ababa University
+Alma College
+West Bengal University of Technology
+University of Wollongong
+Central University of Venezuela
+Aurora University
+Haldia Institute of Technology
+University of Calicut
+University of Natal
+Hamadan University
+Cuza University
+Ghent University
+B.M.S. College for Women
+Sewanee: The University of the South
+High Point University
+Faculdade de Computação
+Universidad de Guadalajara
+Hendrix College
+Dr. A.P.J. Abdul Kalam Technical University
+Southwest Jiaotong University
+Federal University of Rio Grande do Norte
+Skidmore College
+North Georgia College & State University
+CentraleSupélec
+LD College of Engineering
+Sri Sathya Sai Institute of Higher Learning
+St. Thomas' College of Engineering & Technology
+Western Carolina University
+Shandong University of Science and Technology
+Fuzhou University
+Deakin University
+Trinity College
+Chicago State University
+University of Mount Union
+Ithaca College
+Istanbul Teknik Universitesi
+University of Algiers
+Konaseema Institute of Medical Sciences (B.Sc) MLT, Amalapuram
+Ball State University
+Ateneo de Manila University
+École des Ponts ParisTech
+Sonoma State University
+National Institute of Technology, Allahabad
+University of Brasília
+Shandong University
+Università Bocconi
+Ecole centrale de Lyon
+Webster University
+Ho Chi Minh City University of Technology and Education
+Saint Peter's University
+K.N. Toosi University of Technology
+Southern Polytechnic State University
+University of Lübeck
+UVSQ Université de Versailles Saint-Quentin-en-Yvelines
+Universitatea din Craiova
+Comenius University in Bratislava
+The University of Bonn
+Yıldız Technical University
+University of South Alabama
+Kean University
+South Carolina State University
+Zhengzhou University
+Christian-Albrechts-University
+University of Engineering and Technology, Peshawar, Pakistan
+Austin Peay State University
+Westminster College
+University of Dhaka
+Federal University of Sergipe
+University of Michoacan
+Università Tor Vergata
+Faculté polytechnique de Mons
+Florida A&M University
+University of Wroclaw
+Telecom BCN
+University of Nigeria
+National University of Uzbekistan
+Tokyo Gakugei University
+Saint Vincent College
+New Mexico Institute of Mining and Technology
+Myongji University
+North China Electric Power University
+Universidad Mayor de San Andres
+Mahatma Gandhi Institute of Technology
+Louisiana Tech University
+University of Toledo
+Bryn Mawr College
+Florida Southern College
+National Engineering School of Tunis
+National Polytechnic School
+Islamic Azad University
+Universidad Politécnica de Madrid
+Madurai Kamaraj University
+University of Ceylon
+Bolivarian Military Technical Academy
+South Ural State University
+Wilkes University
+Laval University
+Open University
+University of Mary Washington
+Universidade Federal de Mato Grosso do Sul
+East China University of Science and Technology
+East Tennessee State University
+National University of Computer & Emerging Sciences
+University of Auckland, New Zealand
+Universidad Católica de Córdoba, Facultad de Educación
+Konkuk University
+Trinity Western University
+Burg Giebichenstein University of Art and Design
+University of São Paulo Instituto Oceanografico
+Tavrida National V.I. Vernadsky University
+St. Francis Xavier University
+University of Erlangen
+Public University of Navarre
+Khajeh Nasir Toosi University of Technology
+University of Evansville
+Davidson College
+State University of New York at Plattsburgh
+University of Provence - Aix-Marseille I
+Sree Chitra Thirunal College of Engineering
+Visvesvaraya National Institute of Technology
+University of Northern Iowa
+Vietnam National University, Hanoi
+Illinois Wesleyan University
+Awadhesh Pratap Singh University
+Télécom Paris
+University of Southern Queensland
+Baskent University
+Sabancı University
+University of Benin
+Kyonggi University
+Swiss Federal Institute of Technology
+University of Vilnius
+Universidad del Norte
+The Catholic University of America
+Sarah Lawrence College
+Manhattan College
+London School of Economics and Political Science
+College of the Holy Cross
+Porto University
+Universidad Javeriana
+Delft University
+University of Wisconsin-La Crosse
+Dublin City University
+Inha University
+PES University
+Valparaiso University
+BITS Hyderabad
+Linköping University
+College of Staten Island
+University of Puerto Rico
+St. Xavier's College
+University of Parma
+Ramapo College
+PEC University of Technology
+Henan Normal University
+Simmons University
+Saint Petersburg State Electrotechnical University
+Indian Institute of Technology
+University of Basel
+Technical University of Iasi
+Georgia Southern University
+Badji Mokhtar Annaba University
+United States Naval Academy
+Motilal Nehru National Institute Of Technology
+University of Surrey
+Philipps University Marburg
+University of Lugano
+New York University Shanghai
+Singapore University of Technology and Design
+Texas A&M University, Kingsville
+Bocconi University
+Hobart and William Smith Colleges
+Goldsmiths, University of London
+Northwest A&F University
+Chung Yuan Christian University
+University of San Francisco
+University of Granada
+University of Missouri-Kansas City
+University of Arkansas Fayetteville
+Université Côte d'Azur
+University of Groningen
+University of Texas at Dallas
+University of Colorado, Colorado Springs
+Institute Of Technology Of Metals
+University of Brighton
+University of the West of England, Bristol
+The Robert Gordon University
+Universidad Federal de Minas Gerais
+Notre Dame de Namur University
+University of Washington, Seattle
+Glushkov Institute of Cybernetics
+École Polytechnique Fédérale de Lausanne
+University of Alabama
+Southern Cross University
+University of Orleans, France
+University of Salerno
+Uppsala University
+University of Essex
+Singapore Management University
+University of Massachusetts at Amherst
+Université Pierre et Marie Curie
+Montana State University
+Queensland University of Technology
+Case Western University
+Bielefeld University
+Tilburg University
+University of Sheffield
+University of Technology Sydney
+École normale supérieure de Lyon
+City, University of London
+Sant'Anna School of Advanced Studies
+University of Alabama, Tuscaloosa
+Freie Universität Berlin
+University of Massachusetts Lowell
+Frankfurt University of Applied Sciences
+Umeå University
+Florida Institute of Technology
+National Polytechnic Institute of Toulouse
+Technische Universität Berlin
+University of Munich
+Hungarian Academy of Sciences
+University of Nottingham
+Swiss Federal Institute of Technology Lausanne
+Louis Pasteur University
+National Institute of Astrophysics, Optics and Electronics
+Tekniska Läroverkets Kamratförbund r.f.
+College of William and Mary
+Vienna University of Technology
